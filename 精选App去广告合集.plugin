@@ -11,415 +11,415 @@
 
 [Argument]
 # --- 挖煤姬去广告 | 杏九 ---
-app2315_guides = switch,true,type=boolean,tag=隐藏首页「日淘攻略」
-app2315_experiences = switch,true,type=boolean,tag=隐藏首页「购物体验」
-app2315_zones = switch,true,type=boolean,tag=隐藏相机专区 / 明星专区 / 分类专区
-app2315_goods = switch,true,type=boolean,tag=隐藏首页商品瀑布流
-app2315_coupon = switch,true,type=boolean,tag=隐藏卡券中心与购物车优惠券
-app2315_hotsearch = switch,true,type=boolean,tag=隐藏搜索页热搜词
+app2315_guides = switch,true,type=boolean,tag=挖煤姬 - 隐藏首页「日淘攻略」
+app2315_experiences = switch,true,type=boolean,tag=挖煤姬 - 隐藏首页「购物体验」
+app2315_zones = switch,true,type=boolean,tag=挖煤姬 - 隐藏相机专区 / 明星专区 / 分类专区
+app2315_goods = switch,true,type=boolean,tag=挖煤姬 - 隐藏首页商品瀑布流
+app2315_coupon = switch,true,type=boolean,tag=挖煤姬 - 隐藏卡券中心与购物车优惠券
+app2315_hotsearch = switch,true,type=boolean,tag=挖煤姬 - 隐藏搜索页热搜词
 
 
 # --- 淘宝去广告 | 杏九 ---
-app2323_hide_home_icon_bar = switch, true, tag = 首页-金刚区图标栏, desc = 隐藏首页「新人特惠 / 淘宝秒杀 / 领淘金币 / 阿里拍卖」图标栏
-app2323_tab_hide_shangou = switch, false, tag = 首页-顶栏-闪购, desc = 默认保留「闪购」频道 开启后隐藏
-app2323_tab_hide_guobu = switch, true, tag = 首页-顶栏-国补, desc = 隐藏顶栏「国补」频道
-app2323_tab_hide_double12 = switch, true, tag = 首页-顶栏-双12与大促, desc = 隐藏顶栏「双12 / 双11 / 大促」频道
-app2323_tab_hide_fliggy = switch, true, tag = 首页-顶栏-飞猪, desc = 隐藏顶栏「飞猪」频道
-app2323_tab_hide_chuanda = switch, true, tag = 首页-顶栏-穿搭, desc = 隐藏顶栏「穿搭」频道
-app2323_tab_hide_jujia = switch, true, tag = 首页-顶栏-居家, desc = 隐藏顶栏「居家」频道
-app2323_tab_hide_meishi = switch, true, tag = 首页-顶栏-美食, desc = 隐藏顶栏「美食」频道
-app2323_tab_hide_shuma = switch, true, tag = 首页-顶栏-数码, desc = 隐藏顶栏「数码」频道
-app2323_tab_hide_xinpin = switch, true, tag = 首页-顶栏-新品, desc = 隐藏顶栏「新品」频道
-app2323_tab_hide_yundong = switch, true, tag = 首页-顶栏-运动, desc = 隐藏顶栏「运动」频道
-app2323_tab_hide_meizhuang = switch, true, tag = 首页-顶栏-美妆, desc = 隐藏顶栏「美妆」频道
-app2323_tab_hide_huwai = switch, true, tag = 首页-顶栏-户外, desc = 隐藏顶栏「户外」频道
-app2323_tab_hide_muying = switch, true, tag = 首页-顶栏-母婴, desc = 隐藏顶栏「母婴」频道
-app2323_tab_hide_qiche = switch, true, tag = 首页-顶栏-汽车, desc = 隐藏顶栏「汽车」频道
-app2323_tab_hide_yuanchandi = switch, true, tag = 首页-顶栏-原产地, desc = 隐藏顶栏「原产地」频道
-app2323_tab_hide_shepin = switch, true, tag = 首页-顶栏-奢品, desc = 隐藏顶栏「奢品」频道
-app2323_tab_hide_chaowan = switch, true, tag = 首页-顶栏-潮玩, desc = 隐藏顶栏「潮玩」频道
-app2323_tab_hide_shuangdan = switch, true, tag = 首页-顶栏-双旦礼遇, desc = 隐藏顶栏「双旦礼遇」频道
-app2323_tab_hide_chongwu = switch, true, tag = 首页-顶栏-宠物, desc = 隐藏顶栏「宠物」频道
-app2323_tab_hide_chaojilijian = switch, true, tag = 首页-顶栏-超级立减, desc = 隐藏顶栏「超级立减」频道
-app2323_tab_hide_shengqianzhou = switch, true, tag = 首页-顶栏-省钱周, desc = 隐藏顶栏「省钱周」频道
-app2323_tab_hide_unknown = switch, true, tag = 首页-顶栏-未知新频道, desc = 白名单兜底：永久自动屏蔽未来新增的任意未知/大促频道
-app2323_mine_hide_coupon_card = switch, true, tag = 我的-领券中心, desc = 隐藏我的淘宝「领券中心」卡片
+app2323_hide_home_icon_bar = switch, true, tag = 淘宝 - 首页-金刚区图标栏, desc = 隐藏首页「新人特惠 / 淘宝秒杀 / 领淘金币 / 阿里拍卖」图标栏
+app2323_tab_hide_shangou = switch, false, tag = 淘宝 - 首页-顶栏-闪购, desc = 默认保留「闪购」频道 开启后隐藏
+app2323_tab_hide_guobu = switch, true, tag = 淘宝 - 首页-顶栏-国补, desc = 隐藏顶栏「国补」频道
+app2323_tab_hide_double12 = switch, true, tag = 淘宝 - 首页-顶栏-双12与大促, desc = 隐藏顶栏「双12 / 双11 / 大促」频道
+app2323_tab_hide_fliggy = switch, true, tag = 淘宝 - 首页-顶栏-飞猪, desc = 隐藏顶栏「飞猪」频道
+app2323_tab_hide_chuanda = switch, true, tag = 淘宝 - 首页-顶栏-穿搭, desc = 隐藏顶栏「穿搭」频道
+app2323_tab_hide_jujia = switch, true, tag = 淘宝 - 首页-顶栏-居家, desc = 隐藏顶栏「居家」频道
+app2323_tab_hide_meishi = switch, true, tag = 淘宝 - 首页-顶栏-美食, desc = 隐藏顶栏「美食」频道
+app2323_tab_hide_shuma = switch, true, tag = 淘宝 - 首页-顶栏-数码, desc = 隐藏顶栏「数码」频道
+app2323_tab_hide_xinpin = switch, true, tag = 淘宝 - 首页-顶栏-新品, desc = 隐藏顶栏「新品」频道
+app2323_tab_hide_yundong = switch, true, tag = 淘宝 - 首页-顶栏-运动, desc = 隐藏顶栏「运动」频道
+app2323_tab_hide_meizhuang = switch, true, tag = 淘宝 - 首页-顶栏-美妆, desc = 隐藏顶栏「美妆」频道
+app2323_tab_hide_huwai = switch, true, tag = 淘宝 - 首页-顶栏-户外, desc = 隐藏顶栏「户外」频道
+app2323_tab_hide_muying = switch, true, tag = 淘宝 - 首页-顶栏-母婴, desc = 隐藏顶栏「母婴」频道
+app2323_tab_hide_qiche = switch, true, tag = 淘宝 - 首页-顶栏-汽车, desc = 隐藏顶栏「汽车」频道
+app2323_tab_hide_yuanchandi = switch, true, tag = 淘宝 - 首页-顶栏-原产地, desc = 隐藏顶栏「原产地」频道
+app2323_tab_hide_shepin = switch, true, tag = 淘宝 - 首页-顶栏-奢品, desc = 隐藏顶栏「奢品」频道
+app2323_tab_hide_chaowan = switch, true, tag = 淘宝 - 首页-顶栏-潮玩, desc = 隐藏顶栏「潮玩」频道
+app2323_tab_hide_shuangdan = switch, true, tag = 淘宝 - 首页-顶栏-双旦礼遇, desc = 隐藏顶栏「双旦礼遇」频道
+app2323_tab_hide_chongwu = switch, true, tag = 淘宝 - 首页-顶栏-宠物, desc = 隐藏顶栏「宠物」频道
+app2323_tab_hide_chaojilijian = switch, true, tag = 淘宝 - 首页-顶栏-超级立减, desc = 隐藏顶栏「超级立减」频道
+app2323_tab_hide_shengqianzhou = switch, true, tag = 淘宝 - 首页-顶栏-省钱周, desc = 隐藏顶栏「省钱周」频道
+app2323_tab_hide_unknown = switch, true, tag = 淘宝 - 首页-顶栏-未知新频道, desc = 白名单兜底：永久自动屏蔽未来新增的任意未知/大促频道
+app2323_mine_hide_coupon_card = switch, true, tag = 淘宝 - 我的-领券中心, desc = 隐藏我的淘宝「领券中心」卡片
 
 
 # --- 盒马去广告 | 杏九 ---
-app2328_mine_hide_member_card = switch,true,tag=我的页隐藏「会员卡」,desc=默认移除我的页会员相关卡片，关闭后恢复显示
-app2328_mine_hide_toolbar = switch,true,tag=我的页隐藏「工具栏」,desc=默认移除客服小蜜/发票中心等，关闭后恢复显示
+app2328_mine_hide_member_card = switch,true,tag=盒马 - 我的页隐藏「会员卡」,desc=默认移除我的页会员相关卡片，关闭后恢复显示
+app2328_mine_hide_toolbar = switch,true,tag=盒马 - 我的页隐藏「工具栏」,desc=默认移除客服小蜜/发票中心等，关闭后恢复显示
 
 
 # --- 大麦去广告 | 杏九 ---
-app2329_hide_home_hotitem = switch,true,tag=首页隐藏「必看演出」,desc=关闭后恢复首页必看演出模块
-app2329_hide_home_hotshow = switch,true,tag=首页隐藏「热映电影」,desc=关闭后恢复首页热映电影模块
-app2329_hide_home_movie_coming = switch,true,tag=首页隐藏「待映电影」,desc=关闭后恢复首页待映电影模块
+app2329_hide_home_hotitem = switch,true,tag=大麦 - 首页隐藏「必看演出」,desc=关闭后恢复首页必看演出模块
+app2329_hide_home_hotshow = switch,true,tag=大麦 - 首页隐藏「热映电影」,desc=关闭后恢复首页热映电影模块
+app2329_hide_home_movie_coming = switch,true,tag=大麦 - 首页隐藏「待映电影」,desc=关闭后恢复首页待映电影模块
 
 
 # --- 大众点评去广告 | SummerSun ---
-app2334_home_hide_feed = switch, false, tag = 首页-隐藏信息流瀑布, desc = 默认保留首页瀑布流（自动过滤广告卡）；开启后彻底隐藏整个首页瀑布流
-app2334_hide_tab_city = switch, false, tag = 首页-顶栏-城市频道, desc = 默认保留当前城市频道（全部隐藏时自动兜底保留城市频道）
-app2334_hide_tab_hottopic = switch, true, tag = 首页-顶栏-热点, desc = 隐藏首页顶部「热点」频道
-app2334_hide_tab_nearby = switch, true, tag = 首页-顶栏-附近, desc = 隐藏首页顶部「附近」频道
-app2334_hide_tab_follow = switch, true, tag = 首页-顶栏-关注, desc = 隐藏首页顶部「关注」频道
-app2334_hide_tab_pocket = switch, true, tag = 首页-顶栏-口袋专辑, desc = 隐藏首页顶部「口袋专辑」频道
-app2334_hide_tab_waimai = switch, true, tag = 首页-顶栏-品质外卖, desc = 隐藏首页顶部「品质外卖」频道
-app2334_hide_tab_weekend = switch, true, tag = 首页-顶栏-周末去哪, desc = 隐藏首页顶部「周末去哪」频道
-app2334_hide_tab_travel = switch, true, tag = 首页-顶栏-旅行, desc = 隐藏首页顶部「旅行」频道
-app2334_hide_sidebar_float = switch, true, tag = 首页-侧边栏小浮窗, desc = 隐藏首页/详情页右下角小熊猫「免费领」与发布气泡浮窗
-app2334_my_hide_wallet_row = switch, true, tag = 我的-卡券与钱包行, desc = 隐藏我的页「卡券 / 钱包 / 免费试 / 大众评审」行
-app2334_hide_note_center = switch, true, tag = 我的-笔记达人中心, desc = 隐藏我的页「笔记达人中心」及发布第一篇笔记引导
-app2334_hide_checkin_review_cards = switch, true, tag = 我的-打卡足迹与评友中心, desc = 隐藏我的页「打卡足迹 / 评友中心」双卡
-app2334_hide_king_meishi = switch, false, tag = 首页-金刚区-隐藏美食, desc = 开启后隐藏首页金刚区「美食」入口（默认保留）
-app2334_hide_king_xiuxian = switch, false, tag = 首页-金刚区-隐藏休闲玩乐, desc = 开启后隐藏首页金刚区「休闲玩乐」入口（默认保留）
-app2334_hide_king_jiudian = switch, true, tag = 首页-金刚区-隐藏酒店民宿, desc = 开启后隐藏首页金刚区「酒店民宿」入口（默认隐藏，关闭恢复）
-app2334_hide_king_jingdian = switch, true, tag = 首页-金刚区-隐藏景点游玩, desc = 开启后隐藏首页金刚区「景点游玩」入口（默认隐藏，关闭恢复）
-app2334_hide_king_waimai = switch, true, tag = 首页-金刚区-隐藏美团外卖, desc = 开启后隐藏首页金刚区「外卖 / 美团外卖」入口（默认隐藏，关闭恢复）
-app2334_hide_king_yiliao = switch, true, tag = 首页-金刚区-隐藏医疗口腔, desc = 开启后隐藏首页金刚区「医疗口腔」入口（默认隐藏，关闭恢复）
-app2334_hide_king_tejia = switch, true, tag = 首页-金刚区-隐藏特价团, desc = 开启后隐藏首页金刚区「特价团」入口（默认隐藏，关闭恢复）
-app2334_hide_king_shangchang = switch, true, tag = 首页-金刚区-隐藏商场购物, desc = 开启后隐藏首页金刚区「商场购物」入口（默认隐藏，关闭恢复）
-app2334_hide_king_yangche = switch, true, tag = 首页-金刚区-隐藏养车用车, desc = 开启后隐藏首页金刚区「养车用车」入口（默认隐藏，关闭恢复）
-app2334_hide_king_dianying = switch, false, tag = 首页-金刚区-隐藏电影演出, desc = 开启后隐藏首页金刚区「电影演出」入口（默认保留）
-app2334_hide_king_shenghuo = switch, true, tag = 首页-金刚区-隐藏生活服务, desc = 开启后隐藏首页金刚区「生活服务」入口（默认隐藏，关闭恢复）
-app2334_hide_king_shangou = switch, true, tag = 首页-金刚区-隐藏闪购, desc = 开启后隐藏首页金刚区「闪购」入口（默认隐藏，关闭恢复）
-app2334_hide_king_xiaoxiang = switch, true, tag = 首页-金刚区-隐藏小象超市, desc = 开启后隐藏首页金刚区「小象超市」入口（默认隐藏，关闭恢复）
-app2334_hide_king_kanbing = switch, true, tag = 首页-金刚区-隐藏看病买药, desc = 开启后隐藏首页金刚区「看病买药」入口（默认隐藏，关闭恢复）
-app2334_hide_king_lifa = switch, true, tag = 首页-金刚区-隐藏男士理发, desc = 开启后隐藏首页金刚区「男士理发」入口（默认隐藏，关闭恢复）
-app2334_hide_king_anmo = switch, true, tag = 首页-金刚区-隐藏按摩足疗, desc = 开启后隐藏首页金刚区「按摩足疗」入口（默认隐藏，关闭恢复）
-app2334_hide_king_xiyu = switch, true, tag = 首页-金刚区-隐藏洗浴汗蒸, desc = 开启后隐藏首页金刚区「洗浴汗蒸」入口（默认隐藏，关闭恢复）
-app2334_hide_king_ktv = switch, true, tag = 首页-金刚区-隐藏KTV, desc = 开启后隐藏首页金刚区「KTV」入口（默认隐藏，关闭恢复）
-app2334_hide_king_yimei = switch, true, tag = 首页-金刚区-隐藏医学美容, desc = 开启后隐藏首页金刚区「医学美容」入口（默认隐藏，关闭恢复）
-app2334_hide_king_jiuba = switch, true, tag = 首页-金刚区-隐藏酒吧, desc = 开启后隐藏首页金刚区「酒吧」入口（默认隐藏，关闭恢复）
-app2334_hide_king_jianshen = switch, true, tag = 首页-金刚区-隐藏游泳健身, desc = 开启后隐藏首页金刚区「游泳健身」入口（默认隐藏，关闭恢复）
-app2334_hide_king_qinzi = switch, true, tag = 首页-金刚区-隐藏亲子乐园, desc = 开启后隐藏首页金刚区「亲子乐园」入口（默认隐藏，关闭恢复）
-app2334_hide_king_spa = switch, true, tag = 首页-金刚区-隐藏美容SPA, desc = 开启后隐藏首页金刚区「美容SPA」入口（默认隐藏，关闭恢复）
-app2334_hide_king_zizhi = switch, true, tag = 首页-金刚区-隐藏资质规则, desc = 开启后隐藏首页金刚区「资质规则」入口（默认隐藏，关闭恢复）
-app2334_hide_king_all = switch, false, tag = 首页-金刚区-隐藏全部服务, desc = 开启后隐藏首页金刚区「全部服务」入口（默认保留；全部隐藏时自动兜底保留）
-app2334_hide_king_yuangongcan = switch, true, tag = 首页-金刚区-隐藏员工餐, desc = 开启后隐藏首页金刚区「员工餐」入口（默认隐藏，关闭恢复）
-app2334_hide_king_yuangongchalv = switch, true, tag = 首页-金刚区-隐藏员工差旅, desc = 开启后隐藏首页金刚区「员工差旅」入口（默认隐藏，关闭恢复）
-app2334_hide_king_chongwu = switch, true, tag = 首页-金刚区-隐藏宠物, desc = 开启后隐藏首页金刚区「宠物」入口（默认隐藏，关闭恢复）
-app2334_hide_king_liren = switch, true, tag = 首页-金刚区-隐藏丽人美发, desc = 开启后隐藏首页金刚区「丽人美发」入口（默认隐藏，关闭恢复）
+app2334_home_hide_feed = switch, false, tag = 大众点评 - 首页-隐藏信息流瀑布, desc = 默认保留首页瀑布流（自动过滤广告卡）；开启后彻底隐藏整个首页瀑布流
+app2334_hide_tab_city = switch, false, tag = 大众点评 - 首页-顶栏-城市频道, desc = 默认保留当前城市频道（全部隐藏时自动兜底保留城市频道）
+app2334_hide_tab_hottopic = switch, true, tag = 大众点评 - 首页-顶栏-热点, desc = 隐藏首页顶部「热点」频道
+app2334_hide_tab_nearby = switch, true, tag = 大众点评 - 首页-顶栏-附近, desc = 隐藏首页顶部「附近」频道
+app2334_hide_tab_follow = switch, true, tag = 大众点评 - 首页-顶栏-关注, desc = 隐藏首页顶部「关注」频道
+app2334_hide_tab_pocket = switch, true, tag = 大众点评 - 首页-顶栏-口袋专辑, desc = 隐藏首页顶部「口袋专辑」频道
+app2334_hide_tab_waimai = switch, true, tag = 大众点评 - 首页-顶栏-品质外卖, desc = 隐藏首页顶部「品质外卖」频道
+app2334_hide_tab_weekend = switch, true, tag = 大众点评 - 首页-顶栏-周末去哪, desc = 隐藏首页顶部「周末去哪」频道
+app2334_hide_tab_travel = switch, true, tag = 大众点评 - 首页-顶栏-旅行, desc = 隐藏首页顶部「旅行」频道
+app2334_hide_sidebar_float = switch, true, tag = 大众点评 - 首页-侧边栏小浮窗, desc = 隐藏首页/详情页右下角小熊猫「免费领」与发布气泡浮窗
+app2334_my_hide_wallet_row = switch, true, tag = 大众点评 - 我的-卡券与钱包行, desc = 隐藏我的页「卡券 / 钱包 / 免费试 / 大众评审」行
+app2334_hide_note_center = switch, true, tag = 大众点评 - 我的-笔记达人中心, desc = 隐藏我的页「笔记达人中心」及发布第一篇笔记引导
+app2334_hide_checkin_review_cards = switch, true, tag = 大众点评 - 我的-打卡足迹与评友中心, desc = 隐藏我的页「打卡足迹 / 评友中心」双卡
+app2334_hide_king_meishi = switch, false, tag = 大众点评 - 首页-金刚区-隐藏美食, desc = 开启后隐藏首页金刚区「美食」入口（默认保留）
+app2334_hide_king_xiuxian = switch, false, tag = 大众点评 - 首页-金刚区-隐藏休闲玩乐, desc = 开启后隐藏首页金刚区「休闲玩乐」入口（默认保留）
+app2334_hide_king_jiudian = switch, true, tag = 大众点评 - 首页-金刚区-隐藏酒店民宿, desc = 开启后隐藏首页金刚区「酒店民宿」入口（默认隐藏，关闭恢复）
+app2334_hide_king_jingdian = switch, true, tag = 大众点评 - 首页-金刚区-隐藏景点游玩, desc = 开启后隐藏首页金刚区「景点游玩」入口（默认隐藏，关闭恢复）
+app2334_hide_king_waimai = switch, true, tag = 大众点评 - 首页-金刚区-隐藏美团外卖, desc = 开启后隐藏首页金刚区「外卖 / 美团外卖」入口（默认隐藏，关闭恢复）
+app2334_hide_king_yiliao = switch, true, tag = 大众点评 - 首页-金刚区-隐藏医疗口腔, desc = 开启后隐藏首页金刚区「医疗口腔」入口（默认隐藏，关闭恢复）
+app2334_hide_king_tejia = switch, true, tag = 大众点评 - 首页-金刚区-隐藏特价团, desc = 开启后隐藏首页金刚区「特价团」入口（默认隐藏，关闭恢复）
+app2334_hide_king_shangchang = switch, true, tag = 大众点评 - 首页-金刚区-隐藏商场购物, desc = 开启后隐藏首页金刚区「商场购物」入口（默认隐藏，关闭恢复）
+app2334_hide_king_yangche = switch, true, tag = 大众点评 - 首页-金刚区-隐藏养车用车, desc = 开启后隐藏首页金刚区「养车用车」入口（默认隐藏，关闭恢复）
+app2334_hide_king_dianying = switch, false, tag = 大众点评 - 首页-金刚区-隐藏电影演出, desc = 开启后隐藏首页金刚区「电影演出」入口（默认保留）
+app2334_hide_king_shenghuo = switch, true, tag = 大众点评 - 首页-金刚区-隐藏生活服务, desc = 开启后隐藏首页金刚区「生活服务」入口（默认隐藏，关闭恢复）
+app2334_hide_king_shangou = switch, true, tag = 大众点评 - 首页-金刚区-隐藏闪购, desc = 开启后隐藏首页金刚区「闪购」入口（默认隐藏，关闭恢复）
+app2334_hide_king_xiaoxiang = switch, true, tag = 大众点评 - 首页-金刚区-隐藏小象超市, desc = 开启后隐藏首页金刚区「小象超市」入口（默认隐藏，关闭恢复）
+app2334_hide_king_kanbing = switch, true, tag = 大众点评 - 首页-金刚区-隐藏看病买药, desc = 开启后隐藏首页金刚区「看病买药」入口（默认隐藏，关闭恢复）
+app2334_hide_king_lifa = switch, true, tag = 大众点评 - 首页-金刚区-隐藏男士理发, desc = 开启后隐藏首页金刚区「男士理发」入口（默认隐藏，关闭恢复）
+app2334_hide_king_anmo = switch, true, tag = 大众点评 - 首页-金刚区-隐藏按摩足疗, desc = 开启后隐藏首页金刚区「按摩足疗」入口（默认隐藏，关闭恢复）
+app2334_hide_king_xiyu = switch, true, tag = 大众点评 - 首页-金刚区-隐藏洗浴汗蒸, desc = 开启后隐藏首页金刚区「洗浴汗蒸」入口（默认隐藏，关闭恢复）
+app2334_hide_king_ktv = switch, true, tag = 大众点评 - 首页-金刚区-隐藏KTV, desc = 开启后隐藏首页金刚区「KTV」入口（默认隐藏，关闭恢复）
+app2334_hide_king_yimei = switch, true, tag = 大众点评 - 首页-金刚区-隐藏医学美容, desc = 开启后隐藏首页金刚区「医学美容」入口（默认隐藏，关闭恢复）
+app2334_hide_king_jiuba = switch, true, tag = 大众点评 - 首页-金刚区-隐藏酒吧, desc = 开启后隐藏首页金刚区「酒吧」入口（默认隐藏，关闭恢复）
+app2334_hide_king_jianshen = switch, true, tag = 大众点评 - 首页-金刚区-隐藏游泳健身, desc = 开启后隐藏首页金刚区「游泳健身」入口（默认隐藏，关闭恢复）
+app2334_hide_king_qinzi = switch, true, tag = 大众点评 - 首页-金刚区-隐藏亲子乐园, desc = 开启后隐藏首页金刚区「亲子乐园」入口（默认隐藏，关闭恢复）
+app2334_hide_king_spa = switch, true, tag = 大众点评 - 首页-金刚区-隐藏美容SPA, desc = 开启后隐藏首页金刚区「美容SPA」入口（默认隐藏，关闭恢复）
+app2334_hide_king_zizhi = switch, true, tag = 大众点评 - 首页-金刚区-隐藏资质规则, desc = 开启后隐藏首页金刚区「资质规则」入口（默认隐藏，关闭恢复）
+app2334_hide_king_all = switch, false, tag = 大众点评 - 首页-金刚区-隐藏全部服务, desc = 开启后隐藏首页金刚区「全部服务」入口（默认保留；全部隐藏时自动兜底保留）
+app2334_hide_king_yuangongcan = switch, true, tag = 大众点评 - 首页-金刚区-隐藏员工餐, desc = 开启后隐藏首页金刚区「员工餐」入口（默认隐藏，关闭恢复）
+app2334_hide_king_yuangongchalv = switch, true, tag = 大众点评 - 首页-金刚区-隐藏员工差旅, desc = 开启后隐藏首页金刚区「员工差旅」入口（默认隐藏，关闭恢复）
+app2334_hide_king_chongwu = switch, true, tag = 大众点评 - 首页-金刚区-隐藏宠物, desc = 开启后隐藏首页金刚区「宠物」入口（默认隐藏，关闭恢复）
+app2334_hide_king_liren = switch, true, tag = 大众点评 - 首页-金刚区-隐藏丽人美发, desc = 开启后隐藏首页金刚区「丽人美发」入口（默认隐藏，关闭恢复）
 
 
 # --- 天猫去广告 | 杏九 ---
-app2337_home_hide_cash_icon = switch,true,tag=首页隐藏「领现金」,desc=开启后移除首页右上角「领现金」图标
-app2337_home_hide_hot_words = switch,true,tag=首页隐藏搜索框下方热词,desc=开启后移除首页搜索框下方热门搜索词条
-app2337_home_hide_icon_bar = switch,true,tag=首页隐藏金刚区图标栏,desc=开启后移除首页「免单 / 淘宝秒杀 / 天猫超市 / 猫猫币 / 福气红包」图标栏
-app2337_home_hide_promo_cards = switch,true,tag=首页隐藏促销/直播红包卡片,desc=开启后移除首页信息流中的消费券宫格、直播抢红包、活动 Banner 与推广广告卡
-app2337_tab_hide_alihealth = switch,true,tag=隐藏顶栏「阿里健康」,desc=开启后移除首页顶栏「阿里健康」频道
-app2337_tab_hide_guobu = switch,true,tag=隐藏顶栏「国补」,desc=开启后移除首页顶栏「国补」频道
-app2337_tab_hide_baibu = switch,true,tag=隐藏顶栏「百补」,desc=开启后移除首页顶栏「百补」频道
-app2337_mine_hide_coupon_card = switch,true,tag=我的天猫隐藏领券与资产卡,desc=开启后移除我的天猫「双12领券中心 / 红包优惠券借钱 / 无门槛金刚券」卡片
-app2337_mine_hide_icon_bar = switch,true,tag=我的天猫隐藏功能图标栏,desc=开启后移除我的天猫「猫猫币 / 免单 / 免费兑鸡蛋 / 多买多返」图标栏
+app2337_home_hide_cash_icon = switch,true,tag=天猫 - 首页隐藏「领现金」,desc=开启后移除首页右上角「领现金」图标
+app2337_home_hide_hot_words = switch,true,tag=天猫 - 首页隐藏搜索框下方热词,desc=开启后移除首页搜索框下方热门搜索词条
+app2337_home_hide_icon_bar = switch,true,tag=天猫 - 首页隐藏金刚区图标栏,desc=开启后移除首页「免单 / 淘宝秒杀 / 天猫超市 / 猫猫币 / 福气红包」图标栏
+app2337_home_hide_promo_cards = switch,true,tag=天猫 - 首页隐藏促销/直播红包卡片,desc=开启后移除首页信息流中的消费券宫格、直播抢红包、活动 Banner 与推广广告卡
+app2337_tab_hide_alihealth = switch,true,tag=天猫 - 隐藏顶栏「阿里健康」,desc=开启后移除首页顶栏「阿里健康」频道
+app2337_tab_hide_guobu = switch,true,tag=天猫 - 隐藏顶栏「国补」,desc=开启后移除首页顶栏「国补」频道
+app2337_tab_hide_baibu = switch,true,tag=天猫 - 隐藏顶栏「百补」,desc=开启后移除首页顶栏「百补」频道
+app2337_mine_hide_coupon_card = switch,true,tag=天猫 - 我的天猫隐藏领券与资产卡,desc=开启后移除我的天猫「双12领券中心 / 红包优惠券借钱 / 无门槛金刚券」卡片
+app2337_mine_hide_icon_bar = switch,true,tag=天猫 - 我的天猫隐藏功能图标栏,desc=开启后移除我的天猫「猫猫币 / 免单 / 免费兑鸡蛋 / 多买多返」图标栏
 
 
 # --- 沃尔玛去广告 | 杏九 ---
-app2341_walmart_hide_newcomer = switch,true,tag=首页隐藏「新人三单」,desc=开启后移除首页新人3单活动模块，关闭即可恢复
-app2341_walmart_hide_card_row = switch,true,tag=我的页隐藏「领购物卡」营销行,desc=开启后移除我的页领购物卡/简单报/免费领卡等营销图标行，关闭即可恢复
+app2341_walmart_hide_newcomer = switch,true,tag=沃尔玛 - 首页隐藏「新人三单」,desc=开启后移除首页新人3单活动模块，关闭即可恢复
+app2341_walmart_hide_card_row = switch,true,tag=沃尔玛 - 我的页隐藏「领购物卡」营销行,desc=开启后移除我的页领购物卡/简单报/免费领卡等营销图标行，关闭即可恢复
 
 
 # --- 华住会去广告 | 杏九 ---
-app2348_removeTabMall = switch, true, tag = 去除底栏商城, desc = 隐藏底部导航栏「商城」标签
-app2348_removeTabService = switch, true, tag = 去除底栏服务, desc = 隐藏底部导航栏「服务」标签
-app2348_removeTabMember = switch, true, tag = 去除底栏会员, desc = 隐藏底部导航栏「会员」标签
-app2348_removeSearchWord = switch, true, tag = 去除搜索框推荐词, desc = 去除首页搜索框默认推荐词
-app2348_removeHomeNewGuest = switch, true, tag = 去除首页新客专享, desc = 去除首页「新客专享 超值惊喜好礼」卡片
-app2348_removeHomeQuickEntry = switch, true, tag = 去除首页快捷入口, desc = 去除首页「礼遇卡/企业预订/华住商城/逛逛」入口行
-app2348_removeHomeMember = switch, true, tag = 去除首页星会员特权, desc = 去除首页「星会员」月月领券/积分乐园/新年卡模块
-app2348_removeHomeActivity = switch, true, tag = 去除首页活动优惠, desc = 去除首页「活动优惠」模块
-app2348_removeHomeBrand = switch, true, tag = 去除首页华住品牌, desc = 去除首页「华住品牌」模块
-app2348_removeHomeAbout = switch, true, tag = 去除首页了解华住会, desc = 去除首页底部「了解华住会」模块
-app2348_removeMeTools = switch, true, tag = 去除我的常用工具, desc = 去除「我的」页面「常用工具」模块
-app2348_removeDetailRecommend = switch, true, tag = 去除附近推荐酒店, desc = 去除酒店详情页底部「附近推荐酒店」
+app2348_removeTabMall = switch, true, tag = 华住会 - 去除底栏商城, desc = 隐藏底部导航栏「商城」标签
+app2348_removeTabService = switch, true, tag = 华住会 - 去除底栏服务, desc = 隐藏底部导航栏「服务」标签
+app2348_removeTabMember = switch, true, tag = 华住会 - 去除底栏会员, desc = 隐藏底部导航栏「会员」标签
+app2348_removeSearchWord = switch, true, tag = 华住会 - 去除搜索框推荐词, desc = 去除首页搜索框默认推荐词
+app2348_removeHomeNewGuest = switch, true, tag = 华住会 - 去除首页新客专享, desc = 去除首页「新客专享 超值惊喜好礼」卡片
+app2348_removeHomeQuickEntry = switch, true, tag = 华住会 - 去除首页快捷入口, desc = 去除首页「礼遇卡/企业预订/华住商城/逛逛」入口行
+app2348_removeHomeMember = switch, true, tag = 华住会 - 去除首页星会员特权, desc = 去除首页「星会员」月月领券/积分乐园/新年卡模块
+app2348_removeHomeActivity = switch, true, tag = 华住会 - 去除首页活动优惠, desc = 去除首页「活动优惠」模块
+app2348_removeHomeBrand = switch, true, tag = 华住会 - 去除首页华住品牌, desc = 去除首页「华住品牌」模块
+app2348_removeHomeAbout = switch, true, tag = 华住会 - 去除首页了解华住会, desc = 去除首页底部「了解华住会」模块
+app2348_removeMeTools = switch, true, tag = 华住会 - 去除我的常用工具, desc = 去除「我的」页面「常用工具」模块
+app2348_removeDetailRecommend = switch, true, tag = 华住会 - 去除附近推荐酒店, desc = 去除酒店详情页底部「附近推荐酒店」
 
 
 # --- 亚朵去广告 | 杏九 ---
-app2352_newUserGift = switch, true, tag = 首页-新人礼包, desc = 隐藏首页「新人礼包」模块
-app2352_homeQuickEntry = switch, true, tag = 首页-快捷入口, desc = 隐藏首页「签到/任务中心/企业专享/亚朵锦囊」
-app2352_homeBrand = switch, true, tag = 首页-亚朵品牌, desc = 隐藏首页「亚朵品牌」模块
-app2352_homeRecommend = switch, true, tag = 首页-推荐更多, desc = 隐藏首页「推荐更多」模块
-app2352_homeBottom = switch, true, tag = 首页-底部入口, desc = 隐藏首页底部「中国体验，亚朵见 / 企业服务」
-app2352_searchHotArea = switch, true, tag = 搜索页-热门商圈, desc = 隐藏搜索页「热门商圈」模块
-app2352_memberTask = switch, true, tag = 会员页-任务中心, desc = 隐藏会员页「任务中心」模块
-app2352_memberRights = switch, true, tag = 会员页-权益精选, desc = 隐藏会员页「权益精选」模块
-app2352_memberPointHotel = switch, true, tag = 会员页-积分换房, desc = 隐藏会员页「积分换房」模块
-app2352_memberPointMall = switch, true, tag = 会员页-积分商城, desc = 隐藏会员页「积分商城」模块
+app2352_newUserGift = switch, true, tag = 亚朵 - 首页-新人礼包, desc = 隐藏首页「新人礼包」模块
+app2352_homeQuickEntry = switch, true, tag = 亚朵 - 首页-快捷入口, desc = 隐藏首页「签到/任务中心/企业专享/亚朵锦囊」
+app2352_homeBrand = switch, true, tag = 亚朵 - 首页-亚朵品牌, desc = 隐藏首页「亚朵品牌」模块
+app2352_homeRecommend = switch, true, tag = 亚朵 - 首页-推荐更多, desc = 隐藏首页「推荐更多」模块
+app2352_homeBottom = switch, true, tag = 亚朵 - 首页-底部入口, desc = 隐藏首页底部「中国体验，亚朵见 / 企业服务」
+app2352_searchHotArea = switch, true, tag = 亚朵 - 搜索页-热门商圈, desc = 隐藏搜索页「热门商圈」模块
+app2352_memberTask = switch, true, tag = 亚朵 - 会员页-任务中心, desc = 隐藏会员页「任务中心」模块
+app2352_memberRights = switch, true, tag = 亚朵 - 会员页-权益精选, desc = 隐藏会员页「权益精选」模块
+app2352_memberPointHotel = switch, true, tag = 亚朵 - 会员页-积分换房, desc = 隐藏会员页「积分换房」模块
+app2352_memberPointMall = switch, true, tag = 亚朵 - 会员页-积分商城, desc = 隐藏会员页「积分商城」模块
 
 
 # --- 锦江荟去广告 | 杏九 ---
-app2353_homeTopBanner = switch, true, tag = 首页-顶部轮播图, desc = 隐藏首页顶部轮播焦点图
-app2353_aiAssistant = switch, true, tag = 问AI或按住说话, desc = 隐藏底部悬浮的「问AI或按住说话」按钮
-app2353_homeMemberDay = switch, true, tag = 首页-疯狂星期五, desc = 隐藏首页「会员权益 / 疯狂星期五」倒计时模块
-app2353_homeMemberCards = switch, true, tag = 首页-会员四格卡片, desc = 隐藏首页「会员权益/积分攻略/疯狂星期五/积分商城」四格卡片
-app2353_homeHighlights = switch, true, tag = 首页-精彩活动, desc = 隐藏首页「精彩活动」模块
-app2353_listBanner = switch, true, tag = 列表页-活动横幅, desc = 隐藏酒店列表页顶部/腰部活动横幅
-app2353_minePlusCard = switch, true, tag = 我的-Plus卡横幅, desc = 隐藏我的页面「Plus卡」推广横幅
-app2353_detailNearby = switch, true, tag = 详情页-附近酒店, desc = 隐藏酒店详情页底部「附近酒店」推荐
+app2353_homeTopBanner = switch, true, tag = 锦江荟 - 首页-顶部轮播图, desc = 隐藏首页顶部轮播焦点图
+app2353_aiAssistant = switch, true, tag = 锦江荟 - 问AI或按住说话, desc = 隐藏底部悬浮的「问AI或按住说话」按钮
+app2353_homeMemberDay = switch, true, tag = 锦江荟 - 首页-疯狂星期五, desc = 隐藏首页「会员权益 / 疯狂星期五」倒计时模块
+app2353_homeMemberCards = switch, true, tag = 锦江荟 - 首页-会员四格卡片, desc = 隐藏首页「会员权益/积分攻略/疯狂星期五/积分商城」四格卡片
+app2353_homeHighlights = switch, true, tag = 锦江荟 - 首页-精彩活动, desc = 隐藏首页「精彩活动」模块
+app2353_listBanner = switch, true, tag = 锦江荟 - 列表页-活动横幅, desc = 隐藏酒店列表页顶部/腰部活动横幅
+app2353_minePlusCard = switch, true, tag = 锦江荟 - 我的-Plus卡横幅, desc = 隐藏我的页面「Plus卡」推广横幅
+app2353_detailNearby = switch, true, tag = 锦江荟 - 详情页-附近酒店, desc = 隐藏酒店详情页底部「附近酒店」推荐
 
 
 # --- 希尔顿荣誉客会去广告 | 杏九 ---
-app2357_homeTopBanner = switch, true, tag = 首页-顶部轮播图, desc = 隐藏首页顶部大轮播焦点图
-app2357_homeSelected = switch, true, tag = 首页-为您甄选, desc = 隐藏首页「为您甄选」模块
-app2357_homePopularDest = switch, true, tag = 首页-热门目的地, desc = 隐藏首页「热门目的地」模块
-app2357_homeNewHotels = switch, true, tag = 首页-新店开幕, desc = 隐藏首页「新店开幕」模块
-app2357_searchHotCities = switch, true, tag = 搜索页-热门城市, desc = 隐藏搜索页「热门城市」模块
-app2357_accountBenefits = switch, true, tag = 账户页-会员专属入口, desc = 隐藏账户页「联名卡/当季活动/滴滴/积分竞拍」快捷入口
-app2357_accountPoints = switch, true, tag = 账户页-赚取与使用积分, desc = 隐藏账户页「赚取积分 / 使用积分」活动卡片
+app2357_homeTopBanner = switch, true, tag = 希尔顿荣誉客会 - 首页-顶部轮播图, desc = 隐藏首页顶部大轮播焦点图
+app2357_homeSelected = switch, true, tag = 希尔顿荣誉客会 - 首页-为您甄选, desc = 隐藏首页「为您甄选」模块
+app2357_homePopularDest = switch, true, tag = 希尔顿荣誉客会 - 首页-热门目的地, desc = 隐藏首页「热门目的地」模块
+app2357_homeNewHotels = switch, true, tag = 希尔顿荣誉客会 - 首页-新店开幕, desc = 隐藏首页「新店开幕」模块
+app2357_searchHotCities = switch, true, tag = 希尔顿荣誉客会 - 搜索页-热门城市, desc = 隐藏搜索页「热门城市」模块
+app2357_accountBenefits = switch, true, tag = 希尔顿荣誉客会 - 账户页-会员专属入口, desc = 隐藏账户页「联名卡/当季活动/滴滴/积分竞拍」快捷入口
+app2357_accountPoints = switch, true, tag = 希尔顿荣誉客会 - 账户页-赚取与使用积分, desc = 隐藏账户页「赚取积分 / 使用积分」活动卡片
 
 
 # --- 知乎去广告 | 杏九 ---
-app2360_homeClub = switch, true, tag = 首页-活动Tab(CLUB), desc = 隐藏首页顶部 CLUB 等活动标签
-app2360_homeFollow = switch, false, tag = 首页-关注Tab, desc = 隐藏首页顶部关注标签（默认保留）
-app2360_homeHot = switch, true, tag = 首页-热榜Tab, desc = 隐藏首页顶部热榜标签
-app2360_hotWatching = switch, true, tag = 热榜-底部大家都在看, desc = 隐藏热榜页底部的大家都在看推荐流
-app2360_homeAudio = switch, true, tag = 首页-右上角听, desc = 关闭顶栏右上角听书入口
-app2360_homeBubble = switch, true, tag = 首页-底部悬浮气泡, desc = 隐藏首页底部的活动与话题推广悬浮气泡
-app2360_homeSbRing = switch, false, tag = 首页侧边栏-常逛圈子, desc = 隐藏首页左侧边栏中的常逛圈子（默认保留）
-app2360_sPreset = switch, true, tag = 搜索-搜索框预设热词, desc = 隐藏首页与搜索框默认推荐热词
-app2360_sGuess = switch, true, tag = 搜索-猜你想搜, desc = 隐藏搜索页猜你想搜并关闭缓存骨架屏
-app2360_sHot = switch, true, tag = 搜索-大家都在搜, desc = 隐藏搜索页热搜榜并关闭缓存骨架屏
-app2360_sAI = switch, true, tag = 搜索-AI搜索Tab与卡片, desc = 隐藏搜索结果页 AI 标签与 AI 卡片
-app2360_sVoiceHold = switch, true, tag = 搜索-按住提问, desc = 关闭搜索主页语音按住提问按钮
-app2360_sVoiceBar = switch, true, tag = 搜索-继续提问或按住说话, desc = 关闭搜索结果底部继续提问栏
-app2360_sRelSearch = switch, true, tag = 搜索-搜索结果相关搜索, desc = 隐藏搜索结果页中的相关搜索模块
-app2360_sAlsoSearch = switch, true, tag = 搜索-大家还搜了, desc = 隐藏搜索结果页点击返回后插入的大家还搜了
-app2360_sRelAnswer = switch, true, tag = 搜索-回答流相关搜索, desc = 隐藏回答流插页中的相关搜索模块
-app2360_flContact = switch, true, tag = 关注-通讯录朋友横幅, desc = 隐藏关注页通讯录朋友引导横幅
-app2360_flRecFollow = switch, true, tag = 关注-推荐关注列表, desc = 隐藏关注页推荐关注答主列表
-app2360_flRecFeed = switch, true, tag = 关注-为你推荐, desc = 隐藏关注页非关注答主推荐卡片
-app2360_ansClub = switch, true, tag = 回答-相关圈子, desc = 隐藏回答底部相关圈子推荐
-app2360_ansSearch = switch, true, tag = 回答-底部搜索词, desc = 隐藏回答下方热门搜索词胶囊
-app2360_ansFloatSearch = switch, true, tag = 回答-右下角悬浮搜索词, desc = 隐藏回答与文章右下角悬浮搜索胶囊
-app2360_ansGift = switch, true, tag = 回答-送礼物, desc = 隐藏回答底部礼物打赏按钮
-app2360_ansCol = switch, true, tag = 回答-内容所属专栏, desc = 隐藏回答底部所属专栏推荐卡片
-app2360_ansHotCmt = switch, true, tag = 回答-底部悬浮热评, desc = 隐藏回答底部悬浮热评条
-app2360_ansAudio = switch, true, tag = 回答-语音听过条, desc = 隐藏回答与文章内的播客听过朗读入口
-app2360_ansAISummary = switch, true, tag = 回答-AI总结与划重点, desc = 关闭正文划词/段评/AI 助手总结提示
-app2360_ansNext = switch, true, tag = 回答-其他问题与推荐文章, desc = 保留原问题全部回答，仅隐藏往下翻出现的其他问题与推荐文章
-app2360_ansNextAll = switch, false, tag = 回答-隐藏下方全部回答与推荐, desc = 开启后只看当前回答或文章 隐藏下方所有其他回答与推荐（默认保留）
-app2360_pinSearch = switch, true, tag = 想法-底部搜索词, desc = 隐藏想法详情页底部的热门搜索词胶囊
-app2360_pinRelRec = switch, true, tag = 内容-底部相关推荐, desc = 隐藏想法等内容底部的双列相关推荐瀑布流
-app2360_cmtDiscuss = switch, true, tag = 评论-大家在讨论, desc = 隐藏评论区顶部大家在讨论引导条
-app2360_cmtAuthor = switch, true, tag = 评论-作者关注卡, desc = 隐藏评论区顶部作者信息卡片
-app2360_cmtSurvey = switch, true, tag = 评论-评论氛围调查, desc = 隐藏评论区底部满意度表情调查
-app2360_mcSvip = switch, true, tag = 我的-开通盐选会员卡, desc = 隐藏我的页横滑盐选会员卡片
-app2360_mcKvip = switch, true, tag = 我的-开通知识会员卡, desc = 隐藏我的页横滑知识会员卡片
-app2360_mcRecent = switch, true, tag = 我的-横滑卡最近浏览, desc = 隐藏我的页横滑区最近浏览
-app2360_mcBookshelf = switch, true, tag = 我的-横滑卡我的书架, desc = 隐藏我的页横滑区我的书架
-app2360_mcGalaxy = switch, true, tag = 我的-横滑卡社交星系, desc = 隐藏我的页横滑区知乎社交星系
-app2360_mcRing = switch, true, tag = 我的-横滑卡圈子广场, desc = 隐藏我的页横滑区圈子广场
-app2360_mineInsp = switch, true, tag = 我的-灵感Tab, desc = 隐藏个人主页中的灵感标签
-app2360_mineCreate = switch, false, tag = 我的-创作Tab, desc = 隐藏创作标签（默认保留）
-app2360_mineComment = switch, false, tag = 我的-评论Tab, desc = 隐藏评论标签（默认保留）
-app2360_mineVote = switch, false, tag = 我的-赞同Tab, desc = 隐藏赞同标签（默认保留）
-app2360_mineFav = switch, false, tag = 我的-收藏Tab, desc = 隐藏收藏标签（默认保留）
-app2360_mineFollow = switch, false, tag = 我的-关注Tab, desc = 隐藏关注标签（默认保留）
-app2360_sbChallenge = switch, true, tag = 侧边栏-打卡挑战, desc = 隐藏我的侧边栏顶部「打卡挑战」
-app2360_sbCreator = switch, true, tag = 侧边栏-创作中心, desc = 隐藏我的侧边栏顶部「创作中心」
-app2360_sbShelf = switch, true, tag = 侧边栏-我的书架, desc = 隐藏我的侧边栏「我的书架」
-app2360_sbWallet = switch, true, tag = 侧边栏-我的钱包, desc = 隐藏我的侧边栏「我的钱包」
-app2360_sbCourse = switch, true, tag = 侧边栏-我的课程, desc = 隐藏我的侧边栏「我的课程」
-app2360_sbYanxuan = switch, true, tag = 侧边栏-盐言作者助手, desc = 隐藏我的侧边栏「盐言作者助手」
-app2360_sbCoupon = switch, true, tag = 侧边栏-超赞包, desc = 隐藏我的侧边栏「超赞包」
-app2360_sbMall = switch, true, tag = 侧边栏-商城, desc = 隐藏我的侧边栏「商城」
-app2360_sbVipGift = switch, true, tag = 侧边栏-会员好礼, desc = 隐藏我的侧边栏「会员好礼」
-app2360_sbConsult = switch, true, tag = 侧边栏-付费咨询, desc = 隐藏我的侧边栏「付费咨询」
-app2360_sbAIWorks = switch, true, tag = 侧边栏-AI Works, desc = 隐藏我的侧边栏「AI Works」
-app2360_sbYearly = switch, true, tag = 侧边栏-年度盘点, desc = 隐藏我的侧边栏「年度盘点」
-app2360_sbCoin = switch, true, tag = 侧边栏-金币中心, desc = 隐藏我的侧边栏「金币中心」
-app2360_sbCloud = switch, true, tag = 侧边栏-云空间, desc = 隐藏我的侧边栏「云空间」
+app2360_homeClub = switch, true, tag = 知乎 - 首页-活动Tab(CLUB), desc = 隐藏首页顶部 CLUB 等活动标签
+app2360_homeFollow = switch, false, tag = 知乎 - 首页-关注Tab, desc = 隐藏首页顶部关注标签（默认保留）
+app2360_homeHot = switch, true, tag = 知乎 - 首页-热榜Tab, desc = 隐藏首页顶部热榜标签
+app2360_hotWatching = switch, true, tag = 知乎 - 热榜-底部大家都在看, desc = 隐藏热榜页底部的大家都在看推荐流
+app2360_homeAudio = switch, true, tag = 知乎 - 首页-右上角听, desc = 关闭顶栏右上角听书入口
+app2360_homeBubble = switch, true, tag = 知乎 - 首页-底部悬浮气泡, desc = 隐藏首页底部的活动与话题推广悬浮气泡
+app2360_homeSbRing = switch, false, tag = 知乎 - 首页侧边栏-常逛圈子, desc = 隐藏首页左侧边栏中的常逛圈子（默认保留）
+app2360_sPreset = switch, true, tag = 知乎 - 搜索-搜索框预设热词, desc = 隐藏首页与搜索框默认推荐热词
+app2360_sGuess = switch, true, tag = 知乎 - 搜索-猜你想搜, desc = 隐藏搜索页猜你想搜并关闭缓存骨架屏
+app2360_sHot = switch, true, tag = 知乎 - 搜索-大家都在搜, desc = 隐藏搜索页热搜榜并关闭缓存骨架屏
+app2360_sAI = switch, true, tag = 知乎 - 搜索-AI搜索Tab与卡片, desc = 隐藏搜索结果页 AI 标签与 AI 卡片
+app2360_sVoiceHold = switch, true, tag = 知乎 - 搜索-按住提问, desc = 关闭搜索主页语音按住提问按钮
+app2360_sVoiceBar = switch, true, tag = 知乎 - 搜索-继续提问或按住说话, desc = 关闭搜索结果底部继续提问栏
+app2360_sRelSearch = switch, true, tag = 知乎 - 搜索-搜索结果相关搜索, desc = 隐藏搜索结果页中的相关搜索模块
+app2360_sAlsoSearch = switch, true, tag = 知乎 - 搜索-大家还搜了, desc = 隐藏搜索结果页点击返回后插入的大家还搜了
+app2360_sRelAnswer = switch, true, tag = 知乎 - 搜索-回答流相关搜索, desc = 隐藏回答流插页中的相关搜索模块
+app2360_flContact = switch, true, tag = 知乎 - 关注-通讯录朋友横幅, desc = 隐藏关注页通讯录朋友引导横幅
+app2360_flRecFollow = switch, true, tag = 知乎 - 关注-推荐关注列表, desc = 隐藏关注页推荐关注答主列表
+app2360_flRecFeed = switch, true, tag = 知乎 - 关注-为你推荐, desc = 隐藏关注页非关注答主推荐卡片
+app2360_ansClub = switch, true, tag = 知乎 - 回答-相关圈子, desc = 隐藏回答底部相关圈子推荐
+app2360_ansSearch = switch, true, tag = 知乎 - 回答-底部搜索词, desc = 隐藏回答下方热门搜索词胶囊
+app2360_ansFloatSearch = switch, true, tag = 知乎 - 回答-右下角悬浮搜索词, desc = 隐藏回答与文章右下角悬浮搜索胶囊
+app2360_ansGift = switch, true, tag = 知乎 - 回答-送礼物, desc = 隐藏回答底部礼物打赏按钮
+app2360_ansCol = switch, true, tag = 知乎 - 回答-内容所属专栏, desc = 隐藏回答底部所属专栏推荐卡片
+app2360_ansHotCmt = switch, true, tag = 知乎 - 回答-底部悬浮热评, desc = 隐藏回答底部悬浮热评条
+app2360_ansAudio = switch, true, tag = 知乎 - 回答-语音听过条, desc = 隐藏回答与文章内的播客听过朗读入口
+app2360_ansAISummary = switch, true, tag = 知乎 - 回答-AI总结与划重点, desc = 关闭正文划词/段评/AI 助手总结提示
+app2360_ansNext = switch, true, tag = 知乎 - 回答-其他问题与推荐文章, desc = 保留原问题全部回答，仅隐藏往下翻出现的其他问题与推荐文章
+app2360_ansNextAll = switch, false, tag = 知乎 - 回答-隐藏下方全部回答与推荐, desc = 开启后只看当前回答或文章 隐藏下方所有其他回答与推荐（默认保留）
+app2360_pinSearch = switch, true, tag = 知乎 - 想法-底部搜索词, desc = 隐藏想法详情页底部的热门搜索词胶囊
+app2360_pinRelRec = switch, true, tag = 知乎 - 内容-底部相关推荐, desc = 隐藏想法等内容底部的双列相关推荐瀑布流
+app2360_cmtDiscuss = switch, true, tag = 知乎 - 评论-大家在讨论, desc = 隐藏评论区顶部大家在讨论引导条
+app2360_cmtAuthor = switch, true, tag = 知乎 - 评论-作者关注卡, desc = 隐藏评论区顶部作者信息卡片
+app2360_cmtSurvey = switch, true, tag = 知乎 - 评论-评论氛围调查, desc = 隐藏评论区底部满意度表情调查
+app2360_mcSvip = switch, true, tag = 知乎 - 我的-开通盐选会员卡, desc = 隐藏我的页横滑盐选会员卡片
+app2360_mcKvip = switch, true, tag = 知乎 - 我的-开通知识会员卡, desc = 隐藏我的页横滑知识会员卡片
+app2360_mcRecent = switch, true, tag = 知乎 - 我的-横滑卡最近浏览, desc = 隐藏我的页横滑区最近浏览
+app2360_mcBookshelf = switch, true, tag = 知乎 - 我的-横滑卡我的书架, desc = 隐藏我的页横滑区我的书架
+app2360_mcGalaxy = switch, true, tag = 知乎 - 我的-横滑卡社交星系, desc = 隐藏我的页横滑区知乎社交星系
+app2360_mcRing = switch, true, tag = 知乎 - 我的-横滑卡圈子广场, desc = 隐藏我的页横滑区圈子广场
+app2360_mineInsp = switch, true, tag = 知乎 - 我的-灵感Tab, desc = 隐藏个人主页中的灵感标签
+app2360_mineCreate = switch, false, tag = 知乎 - 我的-创作Tab, desc = 隐藏创作标签（默认保留）
+app2360_mineComment = switch, false, tag = 知乎 - 我的-评论Tab, desc = 隐藏评论标签（默认保留）
+app2360_mineVote = switch, false, tag = 知乎 - 我的-赞同Tab, desc = 隐藏赞同标签（默认保留）
+app2360_mineFav = switch, false, tag = 知乎 - 我的-收藏Tab, desc = 隐藏收藏标签（默认保留）
+app2360_mineFollow = switch, false, tag = 知乎 - 我的-关注Tab, desc = 隐藏关注标签（默认保留）
+app2360_sbChallenge = switch, true, tag = 知乎 - 侧边栏-打卡挑战, desc = 隐藏我的侧边栏顶部「打卡挑战」
+app2360_sbCreator = switch, true, tag = 知乎 - 侧边栏-创作中心, desc = 隐藏我的侧边栏顶部「创作中心」
+app2360_sbShelf = switch, true, tag = 知乎 - 侧边栏-我的书架, desc = 隐藏我的侧边栏「我的书架」
+app2360_sbWallet = switch, true, tag = 知乎 - 侧边栏-我的钱包, desc = 隐藏我的侧边栏「我的钱包」
+app2360_sbCourse = switch, true, tag = 知乎 - 侧边栏-我的课程, desc = 隐藏我的侧边栏「我的课程」
+app2360_sbYanxuan = switch, true, tag = 知乎 - 侧边栏-盐言作者助手, desc = 隐藏我的侧边栏「盐言作者助手」
+app2360_sbCoupon = switch, true, tag = 知乎 - 侧边栏-超赞包, desc = 隐藏我的侧边栏「超赞包」
+app2360_sbMall = switch, true, tag = 知乎 - 侧边栏-商城, desc = 隐藏我的侧边栏「商城」
+app2360_sbVipGift = switch, true, tag = 知乎 - 侧边栏-会员好礼, desc = 隐藏我的侧边栏「会员好礼」
+app2360_sbConsult = switch, true, tag = 知乎 - 侧边栏-付费咨询, desc = 隐藏我的侧边栏「付费咨询」
+app2360_sbAIWorks = switch, true, tag = 知乎 - 侧边栏-AI Works, desc = 隐藏我的侧边栏「AI Works」
+app2360_sbYearly = switch, true, tag = 知乎 - 侧边栏-年度盘点, desc = 隐藏我的侧边栏「年度盘点」
+app2360_sbCoin = switch, true, tag = 知乎 - 侧边栏-金币中心, desc = 隐藏我的侧边栏「金币中心」
+app2360_sbCloud = switch, true, tag = 知乎 - 侧边栏-云空间, desc = 隐藏我的侧边栏「云空间」
 
 
 # --- 优酷去广告 | 杏九 ---
-app2362_tabShortDrama = switch, true, tag = 底栏-短剧Tab, desc = 隐藏底部导航栏中的短剧标签
-app2362_tabVip = switch, true, tag = 底栏-会员Tab, desc = 隐藏底部导航栏中的会员标签
-app2362_tabFindMovie = switch, true, tag = 底栏-淘好片Tab, desc = 隐藏底部导航栏中的淘好片标签
-app2362_homeDramaPromo = switch, true, tag = 首页-新剧开播推荐卡, desc = 隐藏轮播下方新剧开播推广模块
-app2362_homeStudyIcon = switch, true, tag = 首页-学习时刻图标, desc = 隐藏首页搜索栏右侧学习时刻运营图标
-app2362_homeFloatBall = switch, true, tag = 首页-活动悬浮球, desc = 隐藏首页边缘浮动活动入口球
-app2362_homePromo = switch, true, tag = 首页-老朋友限时特惠横幅, desc = 隐藏首页顶部会员特惠横幅卡片
-app2362_chTv = switch, true, tag = 顶栏频道-剧集, desc = 隐藏首页顶栏剧集频道
-app2362_chMovie = switch, true, tag = 顶栏频道-电影, desc = 隐藏首页顶栏电影频道
-app2362_chComic = switch, true, tag = 顶栏频道-动漫, desc = 隐藏首页顶栏动漫频道
-app2362_chVariety = switch, true, tag = 顶栏频道-综艺, desc = 隐藏首页顶栏综艺频道
-app2362_chChild = switch, true, tag = 顶栏频道-少儿, desc = 隐藏首页顶栏少儿频道
-app2362_chDoc = switch, true, tag = 顶栏频道-纪录片, desc = 隐藏首页顶栏纪录片频道
-app2362_chJuhaokan = switch, true, tag = 顶栏频道-剧好看, desc = 隐藏首页顶栏剧好看频道
-app2362_chSports = switch, true, tag = 顶栏频道-体育, desc = 隐藏首页顶栏体育频道
-app2362_chCulture = switch, true, tag = 顶栏频道-人文, desc = 隐藏首页顶栏人文频道
-app2362_chAi = switch, true, tag = 顶栏频道-AI专区, desc = 隐藏首页顶栏AI专区频道
-app2362_chLive = switch, true, tag = 顶栏频道-直播, desc = 隐藏首页顶栏直播频道
-app2362_chEnt = switch, true, tag = 顶栏频道-娱乐, desc = 隐藏首页顶栏娱乐频道
-app2362_chGame = switch, true, tag = 顶栏频道-游戏, desc = 隐藏首页顶栏游戏频道
-app2362_chNews = switch, true, tag = 顶栏频道-资讯, desc = 隐藏首页顶栏资讯频道
-app2362_chZhenxiang = switch, true, tag = 顶栏频道-帧享, desc = 隐藏首页顶栏帧享频道
-app2362_chKnowledge = switch, true, tag = 顶栏频道-新知, desc = 隐藏首页顶栏新知频道
-app2362_chLexue = switch, true, tag = 顶栏频道-乐学, desc = 隐藏首页顶栏乐学频道
-app2362_chHealth = switch, true, tag = 顶栏频道-健康, desc = 隐藏首页顶栏健康频道
-app2362_chAuto = switch, true, tag = 顶栏频道-汽车, desc = 隐藏首页顶栏汽车频道
-app2362_chOther = switch, true, tag = 顶栏频道-其他与新增频道, desc = 拦截未来新增的未知频道
-app2362_sbCoin = switch, true, tag = 侧边栏-酷金币兑好礼, desc = 隐藏首页左侧边栏酷金币签到与任务模块
-app2362_sbBuy = switch, true, tag = 侧边栏-周边好物, desc = 隐藏首页左侧边栏优酷购/小卡/周边模块
-app2362_sbGame = switch, true, tag = 侧边栏-即点即玩, desc = 隐藏首页左侧边栏小游戏与抽奖模块
-app2362_sPreset = switch, true, tag = 搜索-搜索框预设热词, desc = 隐藏首页与搜索框默认填充推荐词
-app2362_sHomeAIIcon = switch, true, tag = 搜索-主页左上角AI图标, desc = 隐藏搜索主页顶部左侧AI入口图标
-app2362_sHomeAIBubble = switch, true, tag = 搜索-欢迎使用AI搜索气泡, desc = 隐藏搜索主页AI提示气泡与提问推荐词
-app2362_sResultAI = switch, true, tag = 搜索-结果页问AI入口, desc = 隐藏搜索结果页右上角问AI按钮
-app2362_sDiscover = switch, true, tag = 搜索-搜索发现, desc = 隐藏搜索主页搜索发现热词区
-app2362_sRankList = switch, true, tag = 搜索-榜单, desc = 隐藏搜索主页热搜/电视剧/动漫等榜单区
-app2362_sFilterMovie = switch, true, tag = 搜索-筛选找片, desc = 隐藏搜索主页筛选找片入口块
-app2362_sShortVideoTab = switch, true, tag = 搜索-短视频Tab, desc = 隐藏搜索结果顶部短视频分类标签
-app2362_sRelSearch = switch, true, tag = 搜索-相关搜索, desc = 隐藏搜索结果信息流中的相关搜索词卡
-app2362_sRelWorks = switch, false, tag = 搜索-相关作品, desc = 隐藏搜索结果中的相关作品推荐块（默认保留）
-app2362_sRelShortVideo = switch, true, tag = 搜索-短视频, desc = 隐藏搜索结果中的相关短视频与底部短视频块
-app2362_sMoreWorks = switch, true, tag = 搜索-更多影视作品, desc = 隐藏搜索结果底部更多影视作品推荐流
-app2362_mineHot = switch, true, tag = 我的-畅享热播好内容, desc = 隐藏我的页热播剧集横滑卡片
-app2362_minePromo = switch, true, tag = 我的-会员特惠横条, desc = 隐藏我的页会员特惠与现金红包引导条
-app2362_mineVipBenefit = switch, true, tag = 我的-会员权益, desc = 隐藏我的页九宫格中的会员权益列
-app2362_mineActivity = switch, true, tag = 我的-兴趣活动, desc = 隐藏我的页九宫格中的兴趣活动列
-app2362_mineWelfare = switch, true, tag = 我的-福利中心, desc = 隐藏我的页九宫格中的福利中心列
-app2362_mineExclusiveRec = switch, true, tag = 我的-今日给您的专属推荐, desc = 隐藏我的页今日专属推荐剧集区
-app2362_mineGuessLike = switch, true, tag = 我的-猜你喜欢, desc = 隐藏我的页底部猜你喜欢分页信息流
-app2362_vipCoin = switch, true, tag = 会员-酷金币兑好物, desc = 隐藏会员页中的酷金币兑好物与任务模块
-app2362_playFreeFlow = switch, true, tag = 播放页-我要免流量提示, desc = 隐藏移动网络播放时的免流量推广条
-app2362_playVipBanner = switch, true, tag = 播放页-88VIP开通横幅与按钮, desc = 隐藏播放器下方88VIP大黑卡及折叠开通按钮
-app2362_playHighlightsTab = switch, true, tag = 播放页-看点Tab, desc = 隐藏播放页顶部看点标签
-app2362_playDirectCard = switch, true, tag = 播放页-直通卡Tab, desc = 隐藏播放页顶部直通卡标签
-app2362_playBookmark = switch, true, tag = 播放页-抽书签Tab, desc = 隐藏播放页顶部抽书签标签
-app2362_playRoleWall = switch, true, tag = 播放页-角色墙Tab, desc = 隐藏播放页顶部角色墙标签
-app2362_playCloudMerch = switch, true, tag = 播放页-云周边Tab, desc = 隐藏播放页顶部云周边标签
-app2362_playMatchGame = switch, true, tag = 播放页-对对碰Tab, desc = 隐藏播放页顶部对对碰标签
-app2362_playClub = switch, true, tag = 播放页-剧乐部Tab, desc = 隐藏播放页顶部剧乐部标签
-app2362_playStarCard = switch, true, tag = 播放页-星星卡Tab, desc = 隐藏播放页顶部星星卡标签
-app2362_playOtherTabs = switch, true, tag = 播放页-其他运营活动Tab, desc = 隐藏其余非核心跳转类运营活动标签
-app2362_playBehindScenes = switch, true, tag = 播放页-花絮与精彩片段, desc = 隐藏选集下方花絮、专访与精彩片段卡
-app2362_playExtraClips = switch, true, tag = 播放页-周边与专题视频, desc = 隐藏选集下方衍生周边与专题视频卡
-app2362_playRank = switch, true, tag = 播放页-播放页榜单, desc = 隐藏播放页下方热度与分类排行榜单
-app2362_playRec = switch, true, tag = 播放页-为你推荐, desc = 隐藏播放页底部为你推荐剧集流
-app2362_cmtNotice = switch, true, tag = 讨论区-顶部滚动公告, desc = 隐藏讨论区顶部新剧与活动横幅公告
-app2362_cmtTopic = switch, true, tag = 讨论区-主创团建与热聊, desc = 隐藏讨论区主创团建及话题互动横卡
+app2362_tabShortDrama = switch, true, tag = 优酷 - 底栏-短剧Tab, desc = 隐藏底部导航栏中的短剧标签
+app2362_tabVip = switch, true, tag = 优酷 - 底栏-会员Tab, desc = 隐藏底部导航栏中的会员标签
+app2362_tabFindMovie = switch, true, tag = 优酷 - 底栏-淘好片Tab, desc = 隐藏底部导航栏中的淘好片标签
+app2362_homeDramaPromo = switch, true, tag = 优酷 - 首页-新剧开播推荐卡, desc = 隐藏轮播下方新剧开播推广模块
+app2362_homeStudyIcon = switch, true, tag = 优酷 - 首页-学习时刻图标, desc = 隐藏首页搜索栏右侧学习时刻运营图标
+app2362_homeFloatBall = switch, true, tag = 优酷 - 首页-活动悬浮球, desc = 隐藏首页边缘浮动活动入口球
+app2362_homePromo = switch, true, tag = 优酷 - 首页-老朋友限时特惠横幅, desc = 隐藏首页顶部会员特惠横幅卡片
+app2362_chTv = switch, true, tag = 优酷 - 顶栏频道-剧集, desc = 隐藏首页顶栏剧集频道
+app2362_chMovie = switch, true, tag = 优酷 - 顶栏频道-电影, desc = 隐藏首页顶栏电影频道
+app2362_chComic = switch, true, tag = 优酷 - 顶栏频道-动漫, desc = 隐藏首页顶栏动漫频道
+app2362_chVariety = switch, true, tag = 优酷 - 顶栏频道-综艺, desc = 隐藏首页顶栏综艺频道
+app2362_chChild = switch, true, tag = 优酷 - 顶栏频道-少儿, desc = 隐藏首页顶栏少儿频道
+app2362_chDoc = switch, true, tag = 优酷 - 顶栏频道-纪录片, desc = 隐藏首页顶栏纪录片频道
+app2362_chJuhaokan = switch, true, tag = 优酷 - 顶栏频道-剧好看, desc = 隐藏首页顶栏剧好看频道
+app2362_chSports = switch, true, tag = 优酷 - 顶栏频道-体育, desc = 隐藏首页顶栏体育频道
+app2362_chCulture = switch, true, tag = 优酷 - 顶栏频道-人文, desc = 隐藏首页顶栏人文频道
+app2362_chAi = switch, true, tag = 优酷 - 顶栏频道-AI专区, desc = 隐藏首页顶栏AI专区频道
+app2362_chLive = switch, true, tag = 优酷 - 顶栏频道-直播, desc = 隐藏首页顶栏直播频道
+app2362_chEnt = switch, true, tag = 优酷 - 顶栏频道-娱乐, desc = 隐藏首页顶栏娱乐频道
+app2362_chGame = switch, true, tag = 优酷 - 顶栏频道-游戏, desc = 隐藏首页顶栏游戏频道
+app2362_chNews = switch, true, tag = 优酷 - 顶栏频道-资讯, desc = 隐藏首页顶栏资讯频道
+app2362_chZhenxiang = switch, true, tag = 优酷 - 顶栏频道-帧享, desc = 隐藏首页顶栏帧享频道
+app2362_chKnowledge = switch, true, tag = 优酷 - 顶栏频道-新知, desc = 隐藏首页顶栏新知频道
+app2362_chLexue = switch, true, tag = 优酷 - 顶栏频道-乐学, desc = 隐藏首页顶栏乐学频道
+app2362_chHealth = switch, true, tag = 优酷 - 顶栏频道-健康, desc = 隐藏首页顶栏健康频道
+app2362_chAuto = switch, true, tag = 优酷 - 顶栏频道-汽车, desc = 隐藏首页顶栏汽车频道
+app2362_chOther = switch, true, tag = 优酷 - 顶栏频道-其他与新增频道, desc = 拦截未来新增的未知频道
+app2362_sbCoin = switch, true, tag = 优酷 - 侧边栏-酷金币兑好礼, desc = 隐藏首页左侧边栏酷金币签到与任务模块
+app2362_sbBuy = switch, true, tag = 优酷 - 侧边栏-周边好物, desc = 隐藏首页左侧边栏优酷购/小卡/周边模块
+app2362_sbGame = switch, true, tag = 优酷 - 侧边栏-即点即玩, desc = 隐藏首页左侧边栏小游戏与抽奖模块
+app2362_sPreset = switch, true, tag = 优酷 - 搜索-搜索框预设热词, desc = 隐藏首页与搜索框默认填充推荐词
+app2362_sHomeAIIcon = switch, true, tag = 优酷 - 搜索-主页左上角AI图标, desc = 隐藏搜索主页顶部左侧AI入口图标
+app2362_sHomeAIBubble = switch, true, tag = 优酷 - 搜索-欢迎使用AI搜索气泡, desc = 隐藏搜索主页AI提示气泡与提问推荐词
+app2362_sResultAI = switch, true, tag = 优酷 - 搜索-结果页问AI入口, desc = 隐藏搜索结果页右上角问AI按钮
+app2362_sDiscover = switch, true, tag = 优酷 - 搜索-搜索发现, desc = 隐藏搜索主页搜索发现热词区
+app2362_sRankList = switch, true, tag = 优酷 - 搜索-榜单, desc = 隐藏搜索主页热搜/电视剧/动漫等榜单区
+app2362_sFilterMovie = switch, true, tag = 优酷 - 搜索-筛选找片, desc = 隐藏搜索主页筛选找片入口块
+app2362_sShortVideoTab = switch, true, tag = 优酷 - 搜索-短视频Tab, desc = 隐藏搜索结果顶部短视频分类标签
+app2362_sRelSearch = switch, true, tag = 优酷 - 搜索-相关搜索, desc = 隐藏搜索结果信息流中的相关搜索词卡
+app2362_sRelWorks = switch, false, tag = 优酷 - 搜索-相关作品, desc = 隐藏搜索结果中的相关作品推荐块（默认保留）
+app2362_sRelShortVideo = switch, true, tag = 优酷 - 搜索-短视频, desc = 隐藏搜索结果中的相关短视频与底部短视频块
+app2362_sMoreWorks = switch, true, tag = 优酷 - 搜索-更多影视作品, desc = 隐藏搜索结果底部更多影视作品推荐流
+app2362_mineHot = switch, true, tag = 优酷 - 我的-畅享热播好内容, desc = 隐藏我的页热播剧集横滑卡片
+app2362_minePromo = switch, true, tag = 优酷 - 我的-会员特惠横条, desc = 隐藏我的页会员特惠与现金红包引导条
+app2362_mineVipBenefit = switch, true, tag = 优酷 - 我的-会员权益, desc = 隐藏我的页九宫格中的会员权益列
+app2362_mineActivity = switch, true, tag = 优酷 - 我的-兴趣活动, desc = 隐藏我的页九宫格中的兴趣活动列
+app2362_mineWelfare = switch, true, tag = 优酷 - 我的-福利中心, desc = 隐藏我的页九宫格中的福利中心列
+app2362_mineExclusiveRec = switch, true, tag = 优酷 - 我的-今日给您的专属推荐, desc = 隐藏我的页今日专属推荐剧集区
+app2362_mineGuessLike = switch, true, tag = 优酷 - 我的-猜你喜欢, desc = 隐藏我的页底部猜你喜欢分页信息流
+app2362_vipCoin = switch, true, tag = 优酷 - 会员-酷金币兑好物, desc = 隐藏会员页中的酷金币兑好物与任务模块
+app2362_playFreeFlow = switch, true, tag = 优酷 - 播放页-我要免流量提示, desc = 隐藏移动网络播放时的免流量推广条
+app2362_playVipBanner = switch, true, tag = 优酷 - 播放页-88VIP开通横幅与按钮, desc = 隐藏播放器下方88VIP大黑卡及折叠开通按钮
+app2362_playHighlightsTab = switch, true, tag = 优酷 - 播放页-看点Tab, desc = 隐藏播放页顶部看点标签
+app2362_playDirectCard = switch, true, tag = 优酷 - 播放页-直通卡Tab, desc = 隐藏播放页顶部直通卡标签
+app2362_playBookmark = switch, true, tag = 优酷 - 播放页-抽书签Tab, desc = 隐藏播放页顶部抽书签标签
+app2362_playRoleWall = switch, true, tag = 优酷 - 播放页-角色墙Tab, desc = 隐藏播放页顶部角色墙标签
+app2362_playCloudMerch = switch, true, tag = 优酷 - 播放页-云周边Tab, desc = 隐藏播放页顶部云周边标签
+app2362_playMatchGame = switch, true, tag = 优酷 - 播放页-对对碰Tab, desc = 隐藏播放页顶部对对碰标签
+app2362_playClub = switch, true, tag = 优酷 - 播放页-剧乐部Tab, desc = 隐藏播放页顶部剧乐部标签
+app2362_playStarCard = switch, true, tag = 优酷 - 播放页-星星卡Tab, desc = 隐藏播放页顶部星星卡标签
+app2362_playOtherTabs = switch, true, tag = 优酷 - 播放页-其他运营活动Tab, desc = 隐藏其余非核心跳转类运营活动标签
+app2362_playBehindScenes = switch, true, tag = 优酷 - 播放页-花絮与精彩片段, desc = 隐藏选集下方花絮、专访与精彩片段卡
+app2362_playExtraClips = switch, true, tag = 优酷 - 播放页-周边与专题视频, desc = 隐藏选集下方衍生周边与专题视频卡
+app2362_playRank = switch, true, tag = 优酷 - 播放页-播放页榜单, desc = 隐藏播放页下方热度与分类排行榜单
+app2362_playRec = switch, true, tag = 优酷 - 播放页-为你推荐, desc = 隐藏播放页底部为你推荐剧集流
+app2362_cmtNotice = switch, true, tag = 优酷 - 讨论区-顶部滚动公告, desc = 隐藏讨论区顶部新剧与活动横幅公告
+app2362_cmtTopic = switch, true, tag = 优酷 - 讨论区-主创团建与热聊, desc = 隐藏讨论区主创团建及话题互动横卡
 
 
 # --- 猫眼去广告 | 杏九 ---
-app2363_homeBroadcast = switch, true, false, tag=隐藏首页抢票播报站, desc=隐藏首页顶部金刚位下方的「抢票播报站」卡片
-app2363_homeDiscountCard = switch, true, false, tag=隐藏首页金刚位爆款周边, desc=隐藏首页顶部金刚位下方的「爆款周边」卡片
-app2363_homeGoodsFloor = switch, true, false, tag=隐藏首页中部爆款周边楼层, desc=隐藏首页中部「爆款周边」横滑楼层
-app2363_homeSightsFloor = switch, false, true, tag=隐藏首页景点门票楼层, desc=隐藏首页中部「景点门票」横滑楼层（默认保留）
-app2363_homeMustSeeFloor = switch, false, true, tag=隐藏首页必看演出楼层, desc=隐藏首页中部「必看演出 / 密室玩乐」楼层（默认保留）
-app2363_homeWaterfall = switch, true, false, tag=隐藏首页底部瀑布流, desc=隐藏国内首页底部推荐瀑布流与分类栏（保留香港瀑布流 信息流广告仍屏蔽）
-app2363_showFeatured = switch, true, false, tag=隐藏演出页精选专区, desc=隐藏演出页底部的「精选专区」双列瀑布流、品牌卡、榜单卡与限时团购卡
-app2363_mineWaterfall = switch, true, false, tag=隐藏我的页底部瀑布流, desc=隐藏我的页底部的推荐瀑布流（关闭恢复 广告卡仍屏蔽）
-app2363_searchHotWords = switch, true, false, tag=隐藏搜索框热词, desc=隐藏搜索框预设热词与大家都在搜
-app2363_searchRanking = switch, true, false, tag=隐藏搜索页热搜榜单, desc=隐藏搜索页同城/全国猫眼热搜榜
-app2363_searchBoardSights = switch, true, false, tag=隐藏搜索页景点玩乐榜, desc=隐藏搜索页热门景点与休闲玩乐推荐榜
-app2363_searchResultVideo = switch, true, false, tag=隐藏搜索结果视频区块, desc=隐藏搜索结果「全部」中的视频列表及「视频」分类标签
-app2363_searchResultNews = switch, true, false, tag=隐藏搜索结果资讯区块, desc=隐藏搜索结果「全部」中的资讯列表及「资讯」分类标签
-app2363_searchExtraTabs = switch, true, false, tag=精简搜索页非核心标签, desc=隐藏搜索页「景点门票」「休闲玩乐」标签及对应综合结果
-app2363_movieHotTopic = switch, true, false, tag=隐藏电影详情页热议话题, desc=隐藏电影详情页中的「热议话题」模块
-app2363_movieRelatedNews = switch, true, false, tag=隐藏电影详情页相关快讯, desc=隐藏电影详情页底部的「相关快讯」模块
-app2363_movieRelatedMovies = switch, true, false, tag=隐藏喜欢这部电影的人也喜欢, desc=隐藏电影详情页底部的「喜欢这部电影的人也喜欢 / 相关影片」模块
+app2363_homeBroadcast = switch, true, false, tag=猫眼 - 隐藏首页抢票播报站, desc=隐藏首页顶部金刚位下方的「抢票播报站」卡片
+app2363_homeDiscountCard = switch, true, false, tag=猫眼 - 隐藏首页金刚位爆款周边, desc=隐藏首页顶部金刚位下方的「爆款周边」卡片
+app2363_homeGoodsFloor = switch, true, false, tag=猫眼 - 隐藏首页中部爆款周边楼层, desc=隐藏首页中部「爆款周边」横滑楼层
+app2363_homeSightsFloor = switch, false, true, tag=猫眼 - 隐藏首页景点门票楼层, desc=隐藏首页中部「景点门票」横滑楼层（默认保留）
+app2363_homeMustSeeFloor = switch, false, true, tag=猫眼 - 隐藏首页必看演出楼层, desc=隐藏首页中部「必看演出 / 密室玩乐」楼层（默认保留）
+app2363_homeWaterfall = switch, true, false, tag=猫眼 - 隐藏首页底部瀑布流, desc=隐藏国内首页底部推荐瀑布流与分类栏（保留香港瀑布流 信息流广告仍屏蔽）
+app2363_showFeatured = switch, true, false, tag=猫眼 - 隐藏演出页精选专区, desc=隐藏演出页底部的「精选专区」双列瀑布流、品牌卡、榜单卡与限时团购卡
+app2363_mineWaterfall = switch, true, false, tag=猫眼 - 隐藏我的页底部瀑布流, desc=隐藏我的页底部的推荐瀑布流（关闭恢复 广告卡仍屏蔽）
+app2363_searchHotWords = switch, true, false, tag=猫眼 - 隐藏搜索框热词, desc=隐藏搜索框预设热词与大家都在搜
+app2363_searchRanking = switch, true, false, tag=猫眼 - 隐藏搜索页热搜榜单, desc=隐藏搜索页同城/全国猫眼热搜榜
+app2363_searchBoardSights = switch, true, false, tag=猫眼 - 隐藏搜索页景点玩乐榜, desc=隐藏搜索页热门景点与休闲玩乐推荐榜
+app2363_searchResultVideo = switch, true, false, tag=猫眼 - 隐藏搜索结果视频区块, desc=隐藏搜索结果「全部」中的视频列表及「视频」分类标签
+app2363_searchResultNews = switch, true, false, tag=猫眼 - 隐藏搜索结果资讯区块, desc=隐藏搜索结果「全部」中的资讯列表及「资讯」分类标签
+app2363_searchExtraTabs = switch, true, false, tag=猫眼 - 精简搜索页非核心标签, desc=隐藏搜索页「景点门票」「休闲玩乐」标签及对应综合结果
+app2363_movieHotTopic = switch, true, false, tag=猫眼 - 隐藏电影详情页热议话题, desc=隐藏电影详情页中的「热议话题」模块
+app2363_movieRelatedNews = switch, true, false, tag=猫眼 - 隐藏电影详情页相关快讯, desc=隐藏电影详情页底部的「相关快讯」模块
+app2363_movieRelatedMovies = switch, true, false, tag=猫眼 - 隐藏喜欢这部电影的人也喜欢, desc=隐藏电影详情页底部的「喜欢这部电影的人也喜欢 / 相关影片」模块
 
 
 # --- 瑞幸咖啡去广告 | 杏九 ---
-app2365_homePromoCards = switch, true, false, tag=首页-中部促销三卡片, desc=隐藏首页中部领券、联名抽奖与周边促销卡片组
-app2365_homeRecommend = switch, true, false, tag=首页-人气推荐, desc=隐藏首页「人气推荐」饮品推荐模块
-app2365_homeMallFeed = switch, true, false, tag=首页-底部商品瀑布流, desc=隐藏首页底部的年终大促/热销联名/秒杀即享商品瀑布流
-app2365_aiLuckyFloat = switch, true, false, tag=全局-AI Lucky 悬浮球, desc=隐藏首页与菜单页右下角的 AI Lucky 悬浮图标与气泡
-app2365_mineLittleLuck = switch, true, false, tag=我的-我的小幸运, desc=隐藏我的页「我的小幸运」模块
-app2365_mineGiftCard = switch, true, false, tag=我的-礼品卡, desc=隐藏我的页「礼品卡」推荐模块
-app2365_mineCalendar = switch, true, false, tag=我的-咖啡日历, desc=隐藏我的页「咖啡日历」打卡模块
+app2365_homePromoCards = switch, true, false, tag=瑞幸咖啡 - 首页-中部促销三卡片, desc=隐藏首页中部领券、联名抽奖与周边促销卡片组
+app2365_homeRecommend = switch, true, false, tag=瑞幸咖啡 - 首页-人气推荐, desc=隐藏首页「人气推荐」饮品推荐模块
+app2365_homeMallFeed = switch, true, false, tag=瑞幸咖啡 - 首页-底部商品瀑布流, desc=隐藏首页底部的年终大促/热销联名/秒杀即享商品瀑布流
+app2365_aiLuckyFloat = switch, true, false, tag=瑞幸咖啡 - 全局-AI Lucky 悬浮球, desc=隐藏首页与菜单页右下角的 AI Lucky 悬浮图标与气泡
+app2365_mineLittleLuck = switch, true, false, tag=瑞幸咖啡 - 我的-我的小幸运, desc=隐藏我的页「我的小幸运」模块
+app2365_mineGiftCard = switch, true, false, tag=瑞幸咖啡 - 我的-礼品卡, desc=隐藏我的页「礼品卡」推荐模块
+app2365_mineCalendar = switch, true, false, tag=瑞幸咖啡 - 我的-咖啡日历, desc=隐藏我的页「咖啡日历」打卡模块
 
 
 # --- 必胜客去广告 | 杏九 ---
-app2368_homeAssetsGuide = switch, true, false, tag=首页-资产卡优惠条, desc=隐藏首页会员资产卡下方的优惠滚动条
-app2368_homeMarketingBanner = switch, true, false, tag=首页-活动横幅, desc=隐藏首页金刚位下方的促销横幅
-app2368_homePromoZone = switch, true, false, tag=首页-今日热卖与领券区, desc=隐藏首页「今日热卖 / 尊享卡专享 / 免费领券」三栏推荐卡片
-app2368_homeFeeds = switch, true, false, tag=首页-底部活动与商品瀑布流, desc=隐藏首页下方全部双列活动海报与商品瀑布流
-app2368_mineBenefits = switch, true, false, tag=我的-套餐立即领取与权益卡, desc=隐藏「我的」页下方的各种套餐立即领取与会员权益横滑卡片
-app2368_mineFeeds = switch, true, false, tag=我的-底部推荐活动, desc=隐藏「我的」页底部的活动推荐卡片
+app2368_homeAssetsGuide = switch, true, false, tag=必胜客 - 首页-资产卡优惠条, desc=隐藏首页会员资产卡下方的优惠滚动条
+app2368_homeMarketingBanner = switch, true, false, tag=必胜客 - 首页-活动横幅, desc=隐藏首页金刚位下方的促销横幅
+app2368_homePromoZone = switch, true, false, tag=必胜客 - 首页-今日热卖与领券区, desc=隐藏首页「今日热卖 / 尊享卡专享 / 免费领券」三栏推荐卡片
+app2368_homeFeeds = switch, true, false, tag=必胜客 - 首页-底部活动与商品瀑布流, desc=隐藏首页下方全部双列活动海报与商品瀑布流
+app2368_mineBenefits = switch, true, false, tag=必胜客 - 我的-套餐立即领取与权益卡, desc=隐藏「我的」页下方的各种套餐立即领取与会员权益横滑卡片
+app2368_mineFeeds = switch, true, false, tag=必胜客 - 我的-底部推荐活动, desc=隐藏「我的」页底部的活动推荐卡片
 
 
 # --- 阿里巴巴去广告 | 杏九 ---
-app2371_home_hide_zgc = switch, true, false, tag=首页-隐藏顶栏「找工厂」, desc=开启后移除首页顶栏「找工厂」标签
-app2371_home_hide_gyp = switch, true, false, tag=首页-隐藏顶栏「工业品」, desc=开启后移除首页顶栏「工业品」标签
-app2371_tab_hide_maozi = switch, true, false, tag=首页-隐藏频道「帽子/头巾」, desc=开启后移除首页频道栏「帽子/头巾」
-app2371_tab_hide_shoushi = switch, true, false, tag=首页-隐藏频道「手饰」, desc=开启后移除首页频道栏「手饰」
-app2371_tab_hide_gongzai = switch, true, false, tag=首页-隐藏频道「公仔玩偶」, desc=开启后移除首页频道栏「公仔玩偶」
-app2371_tab_hide_chufang = switch, true, false, tag=首页-隐藏频道「厨房工具」, desc=开启后移除首页频道栏「厨房工具」
-app2371_tab_hide_jujia = switch, true, false, tag=首页-隐藏频道「居家日用」, desc=开启后移除首页频道栏「居家日用」
-app2371_tab_hide_jiajufu = switch, true, false, tag=首页-隐藏频道「家居服」, desc=开启后移除首页频道栏「家居服」
-app2371_tab_hide_gaodian = switch, true, false, tag=首页-隐藏频道「糕点点心」, desc=开启后移除首页频道栏「糕点点心」
-app2371_tab_hide_shipin = switch, true, false, tag=首页-隐藏频道「饰品配件」, desc=开启后移除首页频道栏「饰品配件」
-app2371_tab_hide_zhuomian = switch, true, false, tag=首页-隐藏频道「桌面用品」, desc=开启后移除首页频道栏「桌面用品」
-app2371_tab_hide_qingjie = switch, true, false, tag=首页-隐藏频道「身体清洁」, desc=开启后移除首页频道栏「身体清洁」
-app2371_tab_hide_zhipin = switch, true, false, tag=首页-隐藏频道「纸品湿巾」, desc=开启后移除首页频道栏「纸品湿巾」
-app2371_tab_hide_nvxie = switch, true, false, tag=首页-隐藏频道「女鞋」, desc=开启后移除首页频道栏「女鞋」
-app2371_tab_hide_fashi = switch, true, false, tag=首页-隐藏频道「发饰/头饰」, desc=开启后移除首页频道栏「发饰/头饰」
-app2371_tab_hide_shouna = switch, true, false, tag=首页-隐藏频道「收纳防尘」, desc=开启后移除首页频道栏「收纳防尘」
-app2371_tab_hide_baodai = switch, true, false, tag=首页-隐藏频道「女士包袋」, desc=开启后移除首页频道栏「女士包袋」
-app2371_tab_hide_other = switch, true, false, tag=首页-隐藏其余动态频道, desc=开启后移除上述未列出的其他个性化推荐分类频道
-app2371_home_hide_newuser_card = switch, true, false, tag=首页-隐藏新人专享与0元拿样, desc=开启后移除首页「新人专享 / 0元拿样」卡片
-app2371_home_hide_doorway = switch, true, false, tag=首页-隐藏常逛频道, desc=开启后移除首页「常逛频道」（珠峰榜 / 哇噢定制 / 会员店）卡片
-app2371_home_hide_maybe_like = switch, true, false, tag=首页-隐藏信息流「你可能喜欢的」, desc=开启后移除首页商品流中穿插的「你可能喜欢的」四宫格卡片
-app2371_search_hide_hotword = switch, true, false, tag=搜索-隐藏搜索框滚动热词, desc=开启后移除首页、搜索页、找工厂与工业品搜索框内的默认滚动热词
-app2371_search_hide_discovery = switch, true, false, tag=搜索-隐藏搜索发现, desc=开启后移除搜索页「搜索发现」词条
-app2371_search_hide_hotrank = switch, true, false, tag=搜索-隐藏热搜榜单, desc=开启后移除搜索页底部「热搜榜单」及商机榜单卡片
-app2371_mine_hide_newuser_card = switch, true, false, tag=我的-隐藏新人专享限时福利, desc=开启后移除「我的」页中间的「新人专享 限时福利」横条
-app2371_zgc_hide_modules = switch, true, false, tag=找工厂-隐藏顶部金刚位与榜单, desc=开启后移除「找工厂」页顶部金刚位、哇噢定制/闪电拿样及金牌制造榜等卡片
-app2371_gyp_hide_modules = switch, true, false, tag=工业品-隐藏顶部商家与采购卡片, desc=开启后移除「工业品」页珠峰头部商家、行家AI采/超工制造/企业采购卡片
+app2371_home_hide_zgc = switch, true, false, tag=阿里巴巴 - 首页-隐藏顶栏「找工厂」, desc=开启后移除首页顶栏「找工厂」标签
+app2371_home_hide_gyp = switch, true, false, tag=阿里巴巴 - 首页-隐藏顶栏「工业品」, desc=开启后移除首页顶栏「工业品」标签
+app2371_tab_hide_maozi = switch, true, false, tag=阿里巴巴 - 首页-隐藏频道「帽子/头巾」, desc=开启后移除首页频道栏「帽子/头巾」
+app2371_tab_hide_shoushi = switch, true, false, tag=阿里巴巴 - 首页-隐藏频道「手饰」, desc=开启后移除首页频道栏「手饰」
+app2371_tab_hide_gongzai = switch, true, false, tag=阿里巴巴 - 首页-隐藏频道「公仔玩偶」, desc=开启后移除首页频道栏「公仔玩偶」
+app2371_tab_hide_chufang = switch, true, false, tag=阿里巴巴 - 首页-隐藏频道「厨房工具」, desc=开启后移除首页频道栏「厨房工具」
+app2371_tab_hide_jujia = switch, true, false, tag=阿里巴巴 - 首页-隐藏频道「居家日用」, desc=开启后移除首页频道栏「居家日用」
+app2371_tab_hide_jiajufu = switch, true, false, tag=阿里巴巴 - 首页-隐藏频道「家居服」, desc=开启后移除首页频道栏「家居服」
+app2371_tab_hide_gaodian = switch, true, false, tag=阿里巴巴 - 首页-隐藏频道「糕点点心」, desc=开启后移除首页频道栏「糕点点心」
+app2371_tab_hide_shipin = switch, true, false, tag=阿里巴巴 - 首页-隐藏频道「饰品配件」, desc=开启后移除首页频道栏「饰品配件」
+app2371_tab_hide_zhuomian = switch, true, false, tag=阿里巴巴 - 首页-隐藏频道「桌面用品」, desc=开启后移除首页频道栏「桌面用品」
+app2371_tab_hide_qingjie = switch, true, false, tag=阿里巴巴 - 首页-隐藏频道「身体清洁」, desc=开启后移除首页频道栏「身体清洁」
+app2371_tab_hide_zhipin = switch, true, false, tag=阿里巴巴 - 首页-隐藏频道「纸品湿巾」, desc=开启后移除首页频道栏「纸品湿巾」
+app2371_tab_hide_nvxie = switch, true, false, tag=阿里巴巴 - 首页-隐藏频道「女鞋」, desc=开启后移除首页频道栏「女鞋」
+app2371_tab_hide_fashi = switch, true, false, tag=阿里巴巴 - 首页-隐藏频道「发饰/头饰」, desc=开启后移除首页频道栏「发饰/头饰」
+app2371_tab_hide_shouna = switch, true, false, tag=阿里巴巴 - 首页-隐藏频道「收纳防尘」, desc=开启后移除首页频道栏「收纳防尘」
+app2371_tab_hide_baodai = switch, true, false, tag=阿里巴巴 - 首页-隐藏频道「女士包袋」, desc=开启后移除首页频道栏「女士包袋」
+app2371_tab_hide_other = switch, true, false, tag=阿里巴巴 - 首页-隐藏其余动态频道, desc=开启后移除上述未列出的其他个性化推荐分类频道
+app2371_home_hide_newuser_card = switch, true, false, tag=阿里巴巴 - 首页-隐藏新人专享与0元拿样, desc=开启后移除首页「新人专享 / 0元拿样」卡片
+app2371_home_hide_doorway = switch, true, false, tag=阿里巴巴 - 首页-隐藏常逛频道, desc=开启后移除首页「常逛频道」（珠峰榜 / 哇噢定制 / 会员店）卡片
+app2371_home_hide_maybe_like = switch, true, false, tag=阿里巴巴 - 首页-隐藏信息流「你可能喜欢的」, desc=开启后移除首页商品流中穿插的「你可能喜欢的」四宫格卡片
+app2371_search_hide_hotword = switch, true, false, tag=阿里巴巴 - 搜索-隐藏搜索框滚动热词, desc=开启后移除首页、搜索页、找工厂与工业品搜索框内的默认滚动热词
+app2371_search_hide_discovery = switch, true, false, tag=阿里巴巴 - 搜索-隐藏搜索发现, desc=开启后移除搜索页「搜索发现」词条
+app2371_search_hide_hotrank = switch, true, false, tag=阿里巴巴 - 搜索-隐藏热搜榜单, desc=开启后移除搜索页底部「热搜榜单」及商机榜单卡片
+app2371_mine_hide_newuser_card = switch, true, false, tag=阿里巴巴 - 我的-隐藏新人专享限时福利, desc=开启后移除「我的」页中间的「新人专享 限时福利」横条
+app2371_zgc_hide_modules = switch, true, false, tag=阿里巴巴 - 找工厂-隐藏顶部金刚位与榜单, desc=开启后移除「找工厂」页顶部金刚位、哇噢定制/闪电拿样及金牌制造榜等卡片
+app2371_gyp_hide_modules = switch, true, false, tag=阿里巴巴 - 工业品-隐藏顶部商家与采购卡片, desc=开启后移除「工业品」页珠峰头部商家、行家AI采/超工制造/企业采购卡片
 
 
 # --- 大润发优鲜去广告 | 杏九 ---
-app2376_homeNewUser = switch, true, tag = 首页-新人专享, desc = 隐藏首页顶部「福利1 新人N选一 / 新人专享价 / 新人大礼包」区域
-app2376_mineSavingCard = switch, true, tag = 我的-省钱卡, desc = 隐藏我的页顶部「省钱卡 / 超值优惠券包 / 天天0元领」卡片
-app2376_mineGiftCard = switch, true, tag = 我的-大润发电子购物卡, desc = 隐藏我的页「大润发电子购物卡」购卡推荐卡片
+app2376_homeNewUser = switch, true, tag = 大润发优鲜 - 首页-新人专享, desc = 隐藏首页顶部「福利1 新人N选一 / 新人专享价 / 新人大礼包」区域
+app2376_mineSavingCard = switch, true, tag = 大润发优鲜 - 我的-省钱卡, desc = 隐藏我的页顶部「省钱卡 / 超值优惠券包 / 天天0元领」卡片
+app2376_mineGiftCard = switch, true, tag = 大润发优鲜 - 我的-大润发电子购物卡, desc = 隐藏我的页「大润发电子购物卡」购卡推荐卡片
 
 
 # --- 首旅如家去广告 | 杏九 ---
-app2377_homeServices = switch, true, tag = 首页-金刚位, desc = 隐藏首页「任务中心 / 会员商城 / 电竞酒店 / 商旅客户 / 高星酒店 / 更多」金刚位
-app2377_homeMemberRights = switch, true, tag = 首页-如会员权益, desc = 隐藏首页「如LIFE俱乐部·如会员（会员月月领 / 商城兑好礼 / 邀请特权）」板块
-app2377_homeNewUserGift = switch, true, tag = 首页-新人礼包, desc = 隐藏首页腰部「新人礼包」横幅（同接口其他跨界推广始终拦截）
-app2377_homeSaleRecommend = switch, true, tag = 首页-优惠推荐, desc = 隐藏首页「优惠推荐 / 团购套餐」板块
-app2377_homeCommunity = switch, true, tag = 首页-旅行研究所, desc = 隐藏首页「旅行研究所（出行攻略/焕新好店/会员体验）」瀑布流
-app2377_homeFranchise = switch, true, tag = 首页-加盟合作, desc = 隐藏首页「加盟合作（投资测算/我要加盟/预约参观）」板块
-app2377_homeBrandHall = switch, true, tag = 首页-品牌馆, desc = 隐藏首页「品牌馆（璞隐/如家精选/和颐至尚）」板块
-app2377_homeBrandEndorsement = switch, true, tag = 首页-低价保证与反馈, desc = 隐藏首页底部「低价保证 / 意见反馈」卡片
-app2377_minePrivilege = switch, true, tag = 我的-专属特权, desc = 隐藏我的页「专属特权（每日签到/月月领券/邀请特权等）」卡片
-app2377_mineRainbowBean = switch, true, tag = 我的-彩虹如愿豆, desc = 隐藏我的页「我的彩虹如愿豆（去花豆/去赚豆/会员商城兑好物）」板块
-app2377_mineRuheShop = switch, true, tag = 我的-如盒商城, desc = 隐藏我的页「如盒商城」换购推荐板块
-app2377_mineMemberActivity = switch, true, tag = 我的-会员活动, desc = 隐藏我的页及酒店详情页「免费会员活动」板块
-app2377_detailMoreHotels = switch, true, tag = 酒店详情-更多酒店, desc = 隐藏酒店详情页底部「更多酒店」周边推荐列表
+app2377_homeServices = switch, true, tag = 首旅如家 - 首页-金刚位, desc = 隐藏首页「任务中心 / 会员商城 / 电竞酒店 / 商旅客户 / 高星酒店 / 更多」金刚位
+app2377_homeMemberRights = switch, true, tag = 首旅如家 - 首页-如会员权益, desc = 隐藏首页「如LIFE俱乐部·如会员（会员月月领 / 商城兑好礼 / 邀请特权）」板块
+app2377_homeNewUserGift = switch, true, tag = 首旅如家 - 首页-新人礼包, desc = 隐藏首页腰部「新人礼包」横幅（同接口其他跨界推广始终拦截）
+app2377_homeSaleRecommend = switch, true, tag = 首旅如家 - 首页-优惠推荐, desc = 隐藏首页「优惠推荐 / 团购套餐」板块
+app2377_homeCommunity = switch, true, tag = 首旅如家 - 首页-旅行研究所, desc = 隐藏首页「旅行研究所（出行攻略/焕新好店/会员体验）」瀑布流
+app2377_homeFranchise = switch, true, tag = 首旅如家 - 首页-加盟合作, desc = 隐藏首页「加盟合作（投资测算/我要加盟/预约参观）」板块
+app2377_homeBrandHall = switch, true, tag = 首旅如家 - 首页-品牌馆, desc = 隐藏首页「品牌馆（璞隐/如家精选/和颐至尚）」板块
+app2377_homeBrandEndorsement = switch, true, tag = 首旅如家 - 首页-低价保证与反馈, desc = 隐藏首页底部「低价保证 / 意见反馈」卡片
+app2377_minePrivilege = switch, true, tag = 首旅如家 - 我的-专属特权, desc = 隐藏我的页「专属特权（每日签到/月月领券/邀请特权等）」卡片
+app2377_mineRainbowBean = switch, true, tag = 首旅如家 - 我的-彩虹如愿豆, desc = 隐藏我的页「我的彩虹如愿豆（去花豆/去赚豆/会员商城兑好物）」板块
+app2377_mineRuheShop = switch, true, tag = 首旅如家 - 我的-如盒商城, desc = 隐藏我的页「如盒商城」换购推荐板块
+app2377_mineMemberActivity = switch, true, tag = 首旅如家 - 我的-会员活动, desc = 隐藏我的页及酒店详情页「免费会员活动」板块
+app2377_detailMoreHotels = switch, true, tag = 首旅如家 - 酒店详情-更多酒店, desc = 隐藏酒店详情页底部「更多酒店」周边推荐列表
 
 
 # --- 百度地图去广告 | 杏九 ---
-app2378_tab_hide_ai = switch, true, tag = 底栏-隐藏出行问想想, desc = 隐藏底栏中间「出行问想想 / 长按说话」AI 按钮
-app2378_tab_hide_taxi = switch, true, tag = 底栏-隐藏打车, desc = 隐藏底栏「打车」标签，配合隐藏出行问想想可精简为 首页/周边/我的 三栏
-app2378_home_hide_feed = switch, true, tag = 首页-隐藏推荐与内容精选, desc = 隐藏首页上拉抽屉「精选功能推荐」与「优质内容精选」瀑布流
-app2378_home_hide_ai_trip = switch, true, tag = 首页-隐藏AI此刻出行卡, desc = 隐藏首页底部「AI此刻·最优路线」智能出行卡片
-app2378_search_hide_hotword = switch, true, tag = 搜索-隐藏搜索框热词, desc = 隐藏首页及搜索页搜索框滚动热词
-app2378_search_hide_hotrank = switch, true, tag = 搜索-隐藏热度飙升榜, desc = 隐藏搜索页「热度飙升榜」与「吃喝玩乐」榜
-app2378_search_hide_ai = switch, true, tag = 搜索-隐藏AI模式与问一问, desc = 隐藏搜索页左上角「AI模式」按钮、「AI搜索 一问即答」入口与联想词「问一问AI」条目
-app2378_search_hide_xiaodu = switch, true, tag = 搜索-隐藏小度想想浮标, desc = 隐藏搜索页键盘上方「小度想想」语音浮标与页面引导浮条
-app2378_poi_hide_ask_ai = switch, true, tag = 详情页-隐藏问一问AI, desc = 隐藏地点详情页顶部「问一问 AI」标签
-app2378_poi_hide_ai_search = switch, true, tag = 详情页-隐藏AI你可能想搜, desc = 隐藏地点详情页「AI推荐·你可能想搜/可能想问」卡片
-app2378_poi_hide_notes = switch, true, tag = 详情页-隐藏相关笔记, desc = 隐藏地点详情页横向「相关笔记」图文滑动卡片
-app2378_poi_hide_ai_review = switch, true, tag = 详情页-隐藏AI评价, desc = 隐藏地点详情页评论区「AI评价」卡片
-app2378_poi_hide_hotel = switch, true, tag = 详情页-隐藏附近酒店推荐, desc = 隐藏地点详情页「附近酒店推荐」卡片
-app2378_poi_hide_surrounding = switch, true, tag = 详情页-隐藏周边推荐, desc = 隐藏地点详情页「周边推荐」卡片
-app2378_poi_hide_discover = switch, true, tag = 详情页-隐藏发现瀑布流, desc = 隐藏地点详情页「发现」图文攻略瀑布流
-app2378_route_hide_scenic = switch, true, tag = 路线-隐藏沿途热门景区, desc = 隐藏驾车路线规划页「查看沿途热门景区」推荐卡片
-app2378_mine_hide_ugc = switch, true, tag = 我的-隐藏全民共建, desc = 隐藏我的页「全民共建 / 反馈中心」赏金任务卡
+app2378_tab_hide_ai = switch, true, tag = 百度地图 - 底栏-隐藏出行问想想, desc = 隐藏底栏中间「出行问想想 / 长按说话」AI 按钮
+app2378_tab_hide_taxi = switch, true, tag = 百度地图 - 底栏-隐藏打车, desc = 隐藏底栏「打车」标签，配合隐藏出行问想想可精简为 首页/周边/我的 三栏
+app2378_home_hide_feed = switch, true, tag = 百度地图 - 首页-隐藏推荐与内容精选, desc = 隐藏首页上拉抽屉「精选功能推荐」与「优质内容精选」瀑布流
+app2378_home_hide_ai_trip = switch, true, tag = 百度地图 - 首页-隐藏AI此刻出行卡, desc = 隐藏首页底部「AI此刻·最优路线」智能出行卡片
+app2378_search_hide_hotword = switch, true, tag = 百度地图 - 搜索-隐藏搜索框热词, desc = 隐藏首页及搜索页搜索框滚动热词
+app2378_search_hide_hotrank = switch, true, tag = 百度地图 - 搜索-隐藏热度飙升榜, desc = 隐藏搜索页「热度飙升榜」与「吃喝玩乐」榜
+app2378_search_hide_ai = switch, true, tag = 百度地图 - 搜索-隐藏AI模式与问一问, desc = 隐藏搜索页左上角「AI模式」按钮、「AI搜索 一问即答」入口与联想词「问一问AI」条目
+app2378_search_hide_xiaodu = switch, true, tag = 百度地图 - 搜索-隐藏小度想想浮标, desc = 隐藏搜索页键盘上方「小度想想」语音浮标与页面引导浮条
+app2378_poi_hide_ask_ai = switch, true, tag = 百度地图 - 详情页-隐藏问一问AI, desc = 隐藏地点详情页顶部「问一问 AI」标签
+app2378_poi_hide_ai_search = switch, true, tag = 百度地图 - 详情页-隐藏AI你可能想搜, desc = 隐藏地点详情页「AI推荐·你可能想搜/可能想问」卡片
+app2378_poi_hide_notes = switch, true, tag = 百度地图 - 详情页-隐藏相关笔记, desc = 隐藏地点详情页横向「相关笔记」图文滑动卡片
+app2378_poi_hide_ai_review = switch, true, tag = 百度地图 - 详情页-隐藏AI评价, desc = 隐藏地点详情页评论区「AI评价」卡片
+app2378_poi_hide_hotel = switch, true, tag = 百度地图 - 详情页-隐藏附近酒店推荐, desc = 隐藏地点详情页「附近酒店推荐」卡片
+app2378_poi_hide_surrounding = switch, true, tag = 百度地图 - 详情页-隐藏周边推荐, desc = 隐藏地点详情页「周边推荐」卡片
+app2378_poi_hide_discover = switch, true, tag = 百度地图 - 详情页-隐藏发现瀑布流, desc = 隐藏地点详情页「发现」图文攻略瀑布流
+app2378_route_hide_scenic = switch, true, tag = 百度地图 - 路线-隐藏沿途热门景区, desc = 隐藏驾车路线规划页「查看沿途热门景区」推荐卡片
+app2378_mine_hide_ugc = switch, true, tag = 百度地图 - 我的-隐藏全民共建, desc = 隐藏我的页「全民共建 / 反馈中心」赏金任务卡
 
 
 # --- 美团外卖去广告 | 杏九 ---
-app2390_hide_tab_shenquan = switch, true, tag = 隐藏底栏神券, desc = 隐藏首页底部导航栏神券标签
-app2390_hide_mine_assets = switch, true, tag = 隐藏我的资产, desc = 隐藏我的页我的资产模块
-app2390_hide_mine_wallet = switch, true, tag = 隐藏我的钱包, desc = 隐藏我的页我的钱包模块
-app2390_hide_mine_recommend = switch, true, tag = 隐藏我的更多推荐, desc = 隐藏我的页更多推荐模块
-app2390_hide_mine_favorite = switch, false, tag = 隐藏我的收藏, desc = 隐藏我的页我的收藏模块
-app2390_hide_mine_functions = switch, false, tag = 隐藏我的功能, desc = 隐藏我的页我的功能模块
-app2390_hide_mine_services = switch, false, tag = 隐藏我的服务, desc = 隐藏我的页我的服务模块
+app2390_hide_tab_shenquan = switch, true, tag = 美团外卖 - 隐藏底栏神券, desc = 隐藏首页底部导航栏神券标签
+app2390_hide_mine_assets = switch, true, tag = 美团外卖 - 隐藏我的资产, desc = 隐藏我的页我的资产模块
+app2390_hide_mine_wallet = switch, true, tag = 美团外卖 - 隐藏我的钱包, desc = 隐藏我的页我的钱包模块
+app2390_hide_mine_recommend = switch, true, tag = 美团外卖 - 隐藏我的更多推荐, desc = 隐藏我的页更多推荐模块
+app2390_hide_mine_favorite = switch, false, tag = 美团外卖 - 隐藏我的收藏, desc = 隐藏我的页我的收藏模块
+app2390_hide_mine_functions = switch, false, tag = 美团外卖 - 隐藏我的功能, desc = 隐藏我的页我的功能模块
+app2390_hide_mine_services = switch, false, tag = 美团外卖 - 隐藏我的服务, desc = 隐藏我的页我的服务模块
 
 
 [Rule]
