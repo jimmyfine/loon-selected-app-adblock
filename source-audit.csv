@@ -1,0 +1,96 @@
+﻿channel_date,plugin_name,http_status,syntax_ok,author,decision,source_url,channel_post
+2023-12-13,SevenCat remove ads with ssl unpinning,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/SevenCat_remove_ads_with_ssl_unpinning.plugin,https://t.me/Aa28413761/1286
+2024-01-20,QQKSong remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/QQKSong_remove_ads.plugin,https://t.me/Aa28413761/1336
+2024-05-11,DragonRead remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/DragonRead_remove_ads.plugin,https://t.me/Aa28413761/1403
+2024-05-11,GaoDing remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/GaoDing_remove_ads.plugin,https://t.me/Aa28413761/1405
+2024-05-11,SevenCat remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/SevenCat_remove_ads.plugin,https://t.me/Aa28413761/1404
+2024-05-15,ZongHeng remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/ZongHeng_remove_ads.plugin,https://t.me/Aa28413761/1412
+2024-06-29,Aiinquiry remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/Aiinquiry_remove_ads.plugin,https://t.me/Aa28413761/1440
+2024-06-29,QiXinBao remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/QiXinBao_remove_ads.plugin,https://t.me/Aa28413761/1441
+2024-06-29,ZhuanZhuan remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/ZhuanZhuan_remove_ads.plugin,https://t.me/Aa28413761/1442
+2024-06-30,RiskBird remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/RiskBird_remove_ads.plugin,https://t.me/Aa28413761/1444
+2024-06-30,iMaiCai remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/iMaiCai_remove_ads.plugin,https://t.me/Aa28413761/1445
+2024-07-01,ZuiYou remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/ZuiYou_remove_ads.plugin,https://t.me/Aa28413761/1446
+2024-07-04,MailMaster remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/MailMaster_remove_ads.plugin,https://t.me/Aa28413761/1452
+2024-07-09,360SmartCamera remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/360SmartCamera_remove_ads.plugin,https://t.me/Aa28413761/1462
+2024-07-09,SafetyHome remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/SafetyHome_remove_ads.plugin,https://t.me/Aa28413761/1461
+2024-07-10,FenBi remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/FenBi_remove_ads.plugin,https://t.me/Aa28413761/1466
+2024-07-10,FlyerTea remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/FlyerTea_remove_ads.plugin,https://t.me/Aa28413761/1465
+2024-07-11,KingdeeMyMoney remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/KingdeeMyMoney_remove_ads.plugin,https://t.me/Aa28413761/1471
+2024-07-11,Snowball remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/Snowball_remove_ads.plugin,https://t.me/Aa28413761/1469
+2024-07-11,TV Assistant remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/TV_Assistant_remove_ads.plugin,https://t.me/Aa28413761/1467
+2024-07-11,XiaoHeiHe remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/XiaoHeiHe_remove_ads.plugin,https://t.me/Aa28413761/1468
+2024-07-13,XunLei remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/XunLei_remove_ads.plugin,https://t.me/Aa28413761/1473
+2024-07-14,QuarkBrowser remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/QuarkBrowser_remove_ads.plugin,https://t.me/Aa28413761/1474
+2024-07-16,JiaKaoBaoDian remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/JiaKaoBaoDian_remove_ads.plugin,https://t.me/Aa28413761/1476
+2024-07-16,JiaXiaoDrive remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/JiaXiaoDrive_remove_ads.plugin,https://t.me/Aa28413761/1475
+2024-07-17,AutoHome remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/AutoHome_remove_ads.plugin,https://t.me/Aa28413761/1479
+2024-07-17,DuiTang remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/DuiTang_remove_ads.plugin,https://t.me/Aa28413761/1477
+2024-07-17,KuGou remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/KuGou_remove_ads.plugin,https://t.me/Aa28413761/1480
+2024-07-17,Kuwo remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/Kuwo_remove_ads.plugin,https://t.me/Aa28413761/1481
+2024-07-18,DubbingShow remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/DubbingShow_remove_ads.plugin,https://t.me/Aa28413761/1483
+2024-07-19,BiliComic remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/BiliComic_remove_ads.plugin,https://t.me/Aa28413761/1487
+2024-07-19,KuaiKanComic remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/KuaiKanComic_remove_ads.plugin,https://t.me/Aa28413761/1486
+2024-07-26,Uki remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/Uki_remove_ads.plugin,https://t.me/Aa28413761/1492
+2024-07-29,Douyu remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/Douyu_remove_ads.plugin,https://t.me/Aa28413761/1500
+2024-08-18,BaiduMap remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/BaiduMap_remove_ads.plugin,https://t.me/Aa28413761/1534
+2024-08-18,BooHee remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/BooHee_remove_ads.plugin,https://t.me/Aa28413761/1533
+2024-08-18,MaiMai remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/MaiMai_remove_ads.plugin,https://t.me/Aa28413761/1532
+2024-08-24,YoudaoDict remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/YoudaoDict_remove_ads.plugin,https://t.me/Aa28413761/1539
+2024-08-28,MeiTu remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/MeiTu_remove_ads.plugin,https://t.me/Aa28413761/1544
+2024-09-06,Keep remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/Keep_remove_ads.plugin,https://t.me/Aa28413761/1554
+2024-09-07,123NetWorkDisk remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/123NetWorkDisk_remove_ads.plugin,https://t.me/Aa28413761/1557
+2024-09-07,MeituMYXJ remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/MeituMYXJ_remove_ads.plugin,https://t.me/Aa28413761/1556
+2024-09-07,YoudaoTrans remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/YoudaoTrans_remove_ads.plugin,https://t.me/Aa28413761/1555
+2024-09-08,YY Voice remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/YY_Voice_remove_ads.plugin,https://t.me/Aa28413761/1558
+2024-09-19,91160 remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/91160_remove_ads.plugin,https://t.me/Aa28413761/1564
+2024-09-20,NetEaseGodlike remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/NetEaseGodlike_remove_ads.plugin,https://t.me/Aa28413761/1565
+2024-09-22,SodaMusic remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/SodaMusic_remove_ads.plugin,https://t.me/Aa28413761/1568
+2024-09-23,KuaiDi100 remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/KuaiDi100_remove_ads.plugin,https://t.me/Aa28413761/1570
+2024-09-25,FC Box remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/FC_Box_remove_ads.plugin,https://t.me/Aa28413761/1574
+2024-09-27,捷停车广告,200,True,Androidcn[https://github.com/androidcn],排除：历史旧源，缺少近期有效性证据,https://github.com/androidcn/userscripts/raw/refs/heads/main/jparking_AD.plugin,https://t.me/Aa28413761/1579
+2024-09-30,KGRing remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://gitlab.com/lodepuly/vpn_tool/-/raw/master/Tool/Loon/Plugin/KGRing_remove_ads.plugin,https://t.me/Aa28413761/1586
+2024-11-01,51Job remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://kelee.one/Tool/Loon/Plugin/51Job_remove_ads.plugin,https://t.me/Aa28413761/1648
+2024-11-02,MeetYou remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://kelee.one/Tool/Loon/Plugin/MeetYou_remove_ads.plugin,https://t.me/Aa28413761/1649
+2024-11-03,Yueyou remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://kelee.one/Tool/Loon/Plugin/Yueyou_remove_ads.plugin,https://t.me/Aa28413761/1650
+2024-11-16,MojiWeather remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://kelee.one/Tool/Loon/Plugin/MojiWeather_remove_ads.plugin,https://t.me/Aa28413761/1665
+2024-11-30,Himalaya remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://kelee.one/Tool/Loon/Plugin/Himalaya_remove_ads.plugin,https://t.me/Aa28413761/1684
+2024-12-03,QtingFM remove ads,403,False,,排除：源地址 403/无法读取，不能确认规则有效,https://kelee.one/Tool/Loon/Plugin/QtingFM_remove_ads.plugin,https://t.me/Aa28413761/1687
+2025-09-12,Unicom remove ads,404,False,,排除：源地址 404,https://raw.githubusercontent.com/mist-whisper/Loon/master/Lpx/Unicom_remove_ads.lpx,https://t.me/Aa28413761/1960
+2025-10-18,广告拦截&净化合集,200,True,奶思[https://github.com/fmz200],排除：集合型规则,https://github.com/fmz200/wool_scripts/raw/main/Loon/plugin/blockAds.plugin,https://t.me/Aa28413761/1991
+2025-12-16,weibo,404,False,,排除：源地址 404,https://github.com/fmz200/wool_scripts/raw/main/Loon/plugin/weibo.plugin,https://t.me/Aa28413761/2035
+2026-04-27,XWebAds,404,False,,排除：源地址 404,https://github.com/fmz200/wool_scripts/raw/main/Loon/plugin/XWebAds.plugin,https://t.me/Aa28413761/2177
+2026-11-04,航旅纵横去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Umetrip/refs/heads/main/umetrip.plugin,https://t.me/Aa28413761/2286
+2026-12-04,挖煤姬去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Meruki/refs/heads/main/Meruki.plugin,https://t.me/Aa28413761/2315
+2026-12-07,飞猪去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Fliggy/refs/heads/main/Fliggy.plugin,https://t.me/Aa28413761/2320
+2026-12-09,TaobaoGuide,404,False,,排除：源地址 404,https://raw.githubusercontent.com/xingjiu29/Taobao/refs/heads/main/TaobaoGuide.plugin,https://t.me/Aa28413761/2323
+2026-12-09,淘宝去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Taobao/refs/heads/main/Taobao.plugin,https://t.me/Aa28413761/2323
+2026-12-11,3HK去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/3HK/refs/heads/main/3HK.plugin,https://t.me/Aa28413761/2327
+2026-12-12,大麦去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Damai/refs/heads/main/Damai.plugin,https://t.me/Aa28413761/2329
+2026-12-12,盒马去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Freshippo/refs/heads/main/Freshippo.plugin,https://t.me/Aa28413761/2328
+2026-12-13,大众点评去广告,200,True,SummerSun,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Dianping/refs/heads/main/Dianping.plugin,https://t.me/Aa28413761/2334
+2026-12-13,山姆去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/SamsClub/refs/heads/main/SamsClub.plugin,https://t.me/Aa28413761/2333
+2026-12-14,天猫去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Tmall/refs/heads/main/Tmall.plugin,https://t.me/Aa28413761/2337
+2026-12-16,沃尔玛去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Walmart/refs/heads/main/Walmart.plugin,https://t.me/Aa28413761/2341
+2026-12-17,华住会去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/H-Would-Group/refs/heads/main/H Would Group.plugin,https://t.me/Aa28413761/2348
+2026-12-17,星巴克中国去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Starbucks/refs/heads/main/Starbucks.plugin,https://t.me/Aa28413761/2346
+2026-12-17,麦当劳去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/McDonalds/refs/heads/main/McDonalds.plugin,https://t.me/Aa28413761/2343
+2026-12-18,亚朵去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Atour/refs/heads/main/Atour.plugin,https://t.me/Aa28413761/2352
+2026-12-18,希尔顿荣誉客会去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Hilton/refs/heads/main/Hilton.plugin,https://t.me/Aa28413761/2357
+2026-12-18,锦江荟去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Jin-Jiang-Hotels/refs/heads/main/Jin Jiang Hotels.plugin,https://t.me/Aa28413761/2353
+2026-12-19,知乎去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Zhihu/refs/heads/main/Zhihu.plugin,https://t.me/Aa28413761/2360
+2026-12-20,优酷去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Youku/refs/heads/main/Youku.plugin,https://t.me/Aa28413761/2362
+2026-12-21,Pixiv去广告,200,True,chaoscard[https://github.com/chaoscard],已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/chaoscard/proxyrules/master/Pixiv.lpx,https://t.me/Aa28413761/2364
+2026-12-21,猫眼去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Maoyan/refs/heads/main/Maoyan.plugin,https://t.me/Aa28413761/2363
+2026-12-21,翼支付去广告,200,True,chaoscard[https://github.com/chaoscard],已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/chaoscard/proxyrules/master/BestPay.lpx,https://t.me/Aa28413761/2364
+2026-12-22,瑞幸咖啡去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/LuckinCoffee/refs/heads/main/LuckinCoffee.plugin,https://t.me/Aa28413761/2365
+2026-12-23,必胜客去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/PizzaHut/refs/heads/main/PizzaHut.plugin,https://t.me/Aa28413761/2368
+2026-12-24,阿里巴巴去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/1688/refs/heads/main/1688.plugin,https://t.me/Aa28413761/2371
+2026-12-25,大润发优鲜去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/RT-MART/refs/heads/main/RT-MART.plugin,https://t.me/Aa28413761/2376
+2026-12-25,菜鸟去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Cainiao/refs/heads/main/Cainiao.plugin,https://t.me/Aa28413761/2374
+2026-12-25,首旅如家去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/BTG-Homeinns/refs/heads/main/BTG-Homeinns.plugin,https://t.me/Aa28413761/2377
+2026-12-26,百度地图去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/BaiduMap/refs/heads/main/BaiduMap.plugin,https://t.me/Aa28413761/2378
+2026-12-27,汉堡王中国去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/BurgerKing/refs/heads/main/BurgerKing.plugin,https://t.me/Aa28413761/2387
+2026-12-28,美团外卖去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/Meituan-Waimai/refs/heads/main/Meituan Waimai.plugin,https://t.me/Aa28413761/2390
+2026-12-28,霸王茶姬去广告,200,True,杏九,已并入：2026 独立 App，HTTP 200 且有 Loon 结构,https://raw.githubusercontent.com/xingjiu29/CHAGEE/refs/heads/main/CHAGEE.plugin,https://t.me/Aa28413761/2389
+2026-12-29,bilibiliEx,200,True,nekosayax,排除：混合插件，含非去广告/P2P/付费装扮等功能,https://raw.githubusercontent.com/nekosayax/bilibiliEx/main/bilibiliEx.lpx,https://t.me/Aa28413761/2391
